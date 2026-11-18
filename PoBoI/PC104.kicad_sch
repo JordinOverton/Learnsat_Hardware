@@ -4435,7 +4435,7 @@
 	)
 	(text "DNP"
 		(exclude_from_sim no)
-		(at 19.05 151.13 0)
+		(at 29.21 151.13 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4446,7 +4446,7 @@
 	)
 	(text "DNP"
 		(exclude_from_sim no)
-		(at 39.37 151.13 0)
+		(at 49.53 151.13 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4457,7 +4457,7 @@
 	)
 	(text "Breakout Test Points"
 		(exclude_from_sim no)
-		(at 181.61 63.5 0)
+		(at 198.12 60.96 0)
 		(effects
 			(font
 				(size 1.778 1.778)
@@ -4468,7 +4468,7 @@
 	)
 	(text "DNP"
 		(exclude_from_sim no)
-		(at 87.63 151.13 0)
+		(at 97.79 151.13 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4479,7 +4479,7 @@
 	)
 	(text "DNP"
 		(exclude_from_sim no)
-		(at 113.03 151.13 0)
+		(at 123.19 151.13 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4490,7 +4490,7 @@
 	)
 	(text "DNP"
 		(exclude_from_sim no)
-		(at 134.62 151.13 0)
+		(at 144.78 151.13 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4501,7 +4501,7 @@
 	)
 	(text "Functional LEDS"
 		(exclude_from_sim no)
-		(at 10.16 120.65 0)
+		(at 20.32 120.65 0)
 		(effects
 			(font
 				(size 1.778 1.778)
@@ -4512,7 +4512,7 @@
 	)
 	(text "DNP"
 		(exclude_from_sim no)
-		(at 66.04 151.13 0)
+		(at 76.2 151.13 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4551,7 +4551,7 @@
 		(uuid "8cef3550-dddd-468d-84d5-9492ae386051")
 	)
 	(no_connect
-		(at 115.57 100.33)
+		(at 128.27 93.98)
 		(uuid "0a9b6bd3-91c9-4416-975a-956ad40dc4c1")
 	)
 	(no_connect
@@ -4559,7 +4559,7 @@
 		(uuid "14f3a3ba-c295-4e4d-8b3c-e3a10581e950")
 	)
 	(no_connect
-		(at 92.71 100.33)
+		(at 105.41 93.98)
 		(uuid "3e6d650d-d847-4eaa-b138-7ba136dc01aa")
 	)
 	(no_connect
@@ -4572,7 +4572,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 105.41) (xy 80.01 105.41)
+			(xy 106.68 99.06) (xy 92.71 99.06)
 		)
 		(stroke
 			(width 0)
@@ -4582,7 +4582,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 85.09) (xy 80.01 85.09)
+			(xy 106.68 78.74) (xy 92.71 78.74)
 		)
 		(stroke
 			(width 0)
@@ -4602,7 +4602,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 91.44) (xy 166.37 91.44)
+			(xy 168.91 88.9) (xy 182.88 88.9)
 		)
 		(stroke
 			(width 0)
@@ -4652,7 +4652,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 127) (xy 59.69 124.46)
+			(xy 69.85 127) (xy 69.85 124.46)
 		)
 		(stroke
 			(width 0)
@@ -4662,7 +4662,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 72.39) (xy 10.16 72.39)
+			(xy 40.64 66.04) (xy 22.86 66.04)
 		)
 		(stroke
 			(width 0)
@@ -4682,7 +4682,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 154.94) (xy 81.28 157.48)
+			(xy 91.44 154.94) (xy 91.44 157.48)
 		)
 		(stroke
 			(width 0)
@@ -4692,7 +4692,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 92.71) (xy 10.16 92.71)
+			(xy 40.64 86.36) (xy 22.86 86.36)
 		)
 		(stroke
 			(width 0)
@@ -4702,7 +4702,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 137.16) (xy 81.28 139.7)
+			(xy 91.44 137.16) (xy 91.44 139.7)
 		)
 		(stroke
 			(width 0)
@@ -4722,7 +4722,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 137.16) (xy 59.69 139.7)
+			(xy 69.85 137.16) (xy 69.85 139.7)
 		)
 		(stroke
 			(width 0)
@@ -4732,7 +4732,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 69.85) (xy 62.23 69.85)
+			(xy 60.96 63.5) (xy 74.93 63.5)
 		)
 		(stroke
 			(width 0)
@@ -4752,7 +4752,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 57.15) (xy 60.96 57.15)
+			(xy 60.96 50.8) (xy 73.66 50.8)
 		)
 		(stroke
 			(width 0)
@@ -4762,7 +4762,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 46.99) (xy 10.16 46.99)
+			(xy 40.64 40.64) (xy 22.86 40.64)
 		)
 		(stroke
 			(width 0)
@@ -4782,7 +4782,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 102.87) (xy 114.3 102.87)
+			(xy 148.59 96.52) (xy 127 96.52)
 		)
 		(stroke
 			(width 0)
@@ -4812,7 +4812,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 59.69) (xy 93.98 59.69)
+			(xy 90.17 53.34) (xy 106.68 53.34)
 		)
 		(stroke
 			(width 0)
@@ -4822,7 +4822,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 68.58) (xy 179.07 68.58)
+			(xy 208.28 66.04) (xy 195.58 66.04)
 		)
 		(stroke
 			(width 0)
@@ -4832,7 +4832,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 52.07) (xy 10.16 52.07)
+			(xy 40.64 45.72) (xy 22.86 45.72)
 		)
 		(stroke
 			(width 0)
@@ -4842,7 +4842,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 105.41) (xy 73.66 102.87)
+			(xy 86.36 99.06) (xy 86.36 96.52)
 		)
 		(stroke
 			(width 0)
@@ -4852,7 +4852,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 72.39) (xy 127 72.39)
+			(xy 127 66.04) (xy 139.7 66.04)
 		)
 		(stroke
 			(width 0)
@@ -4862,7 +4862,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 82.55) (xy 114.3 82.55)
+			(xy 147.32 76.2) (xy 127 76.2)
 		)
 		(stroke
 			(width 0)
@@ -4872,7 +4872,7 @@
 	)
 	(wire
 		(pts
-			(xy 12.7 124.46) (xy 10.16 124.46)
+			(xy 22.86 124.46) (xy 20.32 124.46)
 		)
 		(stroke
 			(width 0)
@@ -4882,7 +4882,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 124.46) (xy 57.15 124.46)
+			(xy 69.85 124.46) (xy 67.31 124.46)
 		)
 		(stroke
 			(width 0)
@@ -4892,7 +4892,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 77.47) (xy 127 77.47)
+			(xy 127 71.12) (xy 139.7 71.12)
 		)
 		(stroke
 			(width 0)
@@ -4902,7 +4902,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 74.93) (xy 127 74.93)
+			(xy 127 68.58) (xy 139.7 68.58)
 		)
 		(stroke
 			(width 0)
@@ -4912,7 +4912,7 @@
 	)
 	(wire
 		(pts
-			(xy 12.7 127) (xy 12.7 124.46)
+			(xy 22.86 127) (xy 22.86 124.46)
 		)
 		(stroke
 			(width 0)
@@ -4932,7 +4932,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 124.46) (xy 104.14 124.46)
+			(xy 116.84 124.46) (xy 114.3 124.46)
 		)
 		(stroke
 			(width 0)
@@ -4942,7 +4942,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 105.41) (xy 128.27 105.41)
+			(xy 127 99.06) (xy 140.97 99.06)
 		)
 		(stroke
 			(width 0)
@@ -4972,7 +4972,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 154.94) (xy 106.68 157.48)
+			(xy 116.84 154.94) (xy 116.84 157.48)
 		)
 		(stroke
 			(width 0)
@@ -4982,7 +4982,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 57.15) (xy 10.16 57.15)
+			(xy 40.64 50.8) (xy 22.86 50.8)
 		)
 		(stroke
 			(width 0)
@@ -4992,7 +4992,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 102.87) (xy 93.98 102.87)
+			(xy 86.36 96.52) (xy 106.68 96.52)
 		)
 		(stroke
 			(width 0)
@@ -5002,7 +5002,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 154.94) (xy 128.27 157.48)
+			(xy 138.43 154.94) (xy 138.43 157.48)
 		)
 		(stroke
 			(width 0)
@@ -5012,7 +5012,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 137.16) (xy 33.02 139.7)
+			(xy 43.18 137.16) (xy 43.18 139.7)
 		)
 		(stroke
 			(width 0)
@@ -5022,7 +5022,7 @@
 	)
 	(wire
 		(pts
-			(xy 12.7 154.94) (xy 12.7 157.48)
+			(xy 22.86 154.94) (xy 22.86 157.48)
 		)
 		(stroke
 			(width 0)
@@ -5042,7 +5042,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 76.2) (xy 203.2 76.2)
+			(xy 236.22 73.66) (xy 219.71 73.66)
 		)
 		(stroke
 			(width 0)
@@ -5052,7 +5052,7 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 76.2) (xy 151.13 76.2)
+			(xy 182.88 73.66) (xy 167.64 73.66)
 		)
 		(stroke
 			(width 0)
@@ -5062,7 +5062,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 83.82) (xy 179.07 83.82)
+			(xy 208.28 81.28) (xy 195.58 81.28)
 		)
 		(stroke
 			(width 0)
@@ -5072,7 +5072,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 97.79) (xy 74.93 97.79)
+			(xy 106.68 91.44) (xy 87.63 91.44)
 		)
 		(stroke
 			(width 0)
@@ -5082,7 +5082,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 69.85) (xy 10.16 69.85)
+			(xy 40.64 63.5) (xy 22.86 63.5)
 		)
 		(stroke
 			(width 0)
@@ -5102,7 +5102,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 95.25) (xy 130.81 95.25)
+			(xy 127 88.9) (xy 143.51 88.9)
 		)
 		(stroke
 			(width 0)
@@ -5112,7 +5112,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 59.69) (xy 132.08 59.69)
+			(xy 127 53.34) (xy 144.78 53.34)
 		)
 		(stroke
 			(width 0)
@@ -5132,7 +5132,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 95.25) (xy 74.93 95.25)
+			(xy 106.68 88.9) (xy 87.63 88.9)
 		)
 		(stroke
 			(width 0)
@@ -5142,7 +5142,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 97.79) (xy 130.81 97.79)
+			(xy 127 91.44) (xy 143.51 91.44)
 		)
 		(stroke
 			(width 0)
@@ -5152,7 +5152,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 90.17) (xy 48.26 90.17)
+			(xy 74.93 83.82) (xy 60.96 83.82)
 		)
 		(stroke
 			(width 0)
@@ -5162,7 +5162,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 80.01) (xy 93.98 80.01)
+			(xy 83.82 73.66) (xy 106.68 73.66)
 		)
 		(stroke
 			(width 0)
@@ -5172,7 +5172,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 82.55) (xy 93.98 82.55)
+			(xy 88.9 76.2) (xy 106.68 76.2)
 		)
 		(stroke
 			(width 0)
@@ -5182,7 +5182,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 83.82) (xy 201.93 83.82)
+			(xy 236.22 81.28) (xy 218.44 81.28)
 		)
 		(stroke
 			(width 0)
@@ -5192,7 +5192,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 72.39) (xy 62.23 72.39)
+			(xy 60.96 66.04) (xy 74.93 66.04)
 		)
 		(stroke
 			(width 0)
@@ -5202,7 +5202,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 77.47) (xy 80.01 77.47)
+			(xy 106.68 71.12) (xy 92.71 71.12)
 		)
 		(stroke
 			(width 0)
@@ -5212,7 +5212,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 92.71) (xy 152.4 91.44)
+			(xy 168.91 90.17) (xy 168.91 88.9)
 		)
 		(stroke
 			(width 0)
@@ -5222,7 +5222,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 124.46) (xy 78.74 124.46)
+			(xy 91.44 124.46) (xy 88.9 124.46)
 		)
 		(stroke
 			(width 0)
@@ -5232,7 +5232,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 100.33) (xy 92.71 100.33)
+			(xy 106.68 93.98) (xy 105.41 93.98)
 		)
 		(stroke
 			(width 0)
@@ -5242,7 +5242,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 100.33) (xy 115.57 100.33)
+			(xy 127 93.98) (xy 128.27 93.98)
 		)
 		(stroke
 			(width 0)
@@ -5252,7 +5252,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 127) (xy 33.02 124.46)
+			(xy 43.18 127) (xy 43.18 124.46)
 		)
 		(stroke
 			(width 0)
@@ -5262,7 +5262,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 154.94) (xy 33.02 157.48)
+			(xy 43.18 154.94) (xy 43.18 157.48)
 		)
 		(stroke
 			(width 0)
@@ -5272,7 +5272,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 72.39) (xy 80.01 72.39)
+			(xy 106.68 66.04) (xy 92.71 66.04)
 		)
 		(stroke
 			(width 0)
@@ -5292,7 +5292,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 80.01) (xy 114.3 80.01)
+			(xy 152.4 73.66) (xy 127 73.66)
 		)
 		(stroke
 			(width 0)
@@ -5302,7 +5302,7 @@
 	)
 	(wire
 		(pts
-			(xy 12.7 137.16) (xy 12.7 139.7)
+			(xy 22.86 137.16) (xy 22.86 139.7)
 		)
 		(stroke
 			(width 0)
@@ -5312,7 +5312,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 127) (xy 81.28 124.46)
+			(xy 91.44 127) (xy 91.44 124.46)
 		)
 		(stroke
 			(width 0)
@@ -5322,7 +5322,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 85.09) (xy 127 85.09)
+			(xy 127 78.74) (xy 139.7 78.74)
 		)
 		(stroke
 			(width 0)
@@ -5342,7 +5342,7 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 68.58) (xy 151.13 68.58)
+			(xy 182.88 66.04) (xy 167.64 66.04)
 		)
 		(stroke
 			(width 0)
@@ -5352,7 +5352,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 139.7) (xy 128.27 142.24)
+			(xy 138.43 139.7) (xy 138.43 142.24)
 		)
 		(stroke
 			(width 0)
@@ -5362,7 +5362,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 49.53) (xy 10.16 49.53)
+			(xy 40.64 43.18) (xy 22.86 43.18)
 		)
 		(stroke
 			(width 0)
@@ -5372,7 +5372,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 124.46) (xy 125.73 124.46)
+			(xy 138.43 124.46) (xy 135.89 124.46)
 		)
 		(stroke
 			(width 0)
@@ -5382,7 +5382,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 124.46) (xy 30.48 124.46)
+			(xy 43.18 124.46) (xy 40.64 124.46)
 		)
 		(stroke
 			(width 0)
@@ -5392,7 +5392,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 74.93) (xy 80.01 74.93)
+			(xy 106.68 68.58) (xy 92.71 68.58)
 		)
 		(stroke
 			(width 0)
@@ -5402,7 +5402,7 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 83.82) (xy 151.13 83.82)
+			(xy 182.88 81.28) (xy 167.64 81.28)
 		)
 		(stroke
 			(width 0)
@@ -5412,7 +5412,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 59.69) (xy 10.16 59.69)
+			(xy 40.64 53.34) (xy 22.86 53.34)
 		)
 		(stroke
 			(width 0)
@@ -5422,7 +5422,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 154.94) (xy 59.69 157.48)
+			(xy 69.85 154.94) (xy 69.85 157.48)
 		)
 		(stroke
 			(width 0)
@@ -5442,7 +5442,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 44.45) (xy 10.16 44.45)
+			(xy 40.64 38.1) (xy 22.86 38.1)
 		)
 		(stroke
 			(width 0)
@@ -5452,7 +5452,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 139.7) (xy 106.68 142.24)
+			(xy 116.84 139.7) (xy 116.84 142.24)
 		)
 		(stroke
 			(width 0)
@@ -5462,7 +5462,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 80.01) (xy 10.16 80.01)
+			(xy 40.64 73.66) (xy 22.86 73.66)
 		)
 		(stroke
 			(width 0)
@@ -5472,7 +5472,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 76.2) (xy 179.07 76.2)
+			(xy 208.28 73.66) (xy 195.58 73.66)
 		)
 		(stroke
 			(width 0)
@@ -5482,7 +5482,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 68.58) (xy 219.71 68.58)
+			(xy 219.71 66.04) (xy 236.22 66.04)
 		)
 		(stroke
 			(width 0)
@@ -5501,7 +5501,7 @@
 		(uuid "ff6a31ce-0188-4a0a-b8a3-5048f88a3d91")
 	)
 	(label "5V_Secondary"
-		(at 78.74 124.46 0)
+		(at 88.9 124.46 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5511,7 +5511,7 @@
 		(uuid "008ec1c4-1499-495a-80c3-e11880adef8a")
 	)
 	(label "VBATT_Primary"
-		(at 74.93 95.25 0)
+		(at 87.63 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5521,7 +5521,7 @@
 		(uuid "0333b123-50e2-44ed-9803-cadd32ef67e3")
 	)
 	(label "5V_Primary"
-		(at 114.3 72.39 0)
+		(at 127 66.04 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5531,7 +5531,7 @@
 		(uuid "12fe1e79-dc4c-47b9-a9ae-d956f7b65315")
 	)
 	(label "RS-485B"
-		(at 10.16 69.85 0)
+		(at 22.86 63.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5541,7 +5541,7 @@
 		(uuid "1692b680-6095-44f6-95bc-8a4bed380fab")
 	)
 	(label "VBatt_Primary"
-		(at 203.2 68.58 0)
+		(at 219.71 66.04 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5551,7 +5551,7 @@
 		(uuid "1a7aad8d-5700-409c-b110-77b9838081bb")
 	)
 	(label "TEMP_TELEM"
-		(at 10.16 57.15 0)
+		(at 22.86 50.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5561,7 +5561,7 @@
 		(uuid "1b8c5919-4126-4b20-a3d4-c1dedfb53993")
 	)
 	(label "OBC_HB"
-		(at 53.306 72.39 0)
+		(at 66.006 66.04 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5571,7 +5571,7 @@
 		(uuid "27d4c90f-3a61-49a5-bf61-64f452b97c27")
 	)
 	(label "VBATT_Secondary"
-		(at 74.93 97.79 0)
+		(at 87.63 91.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5581,7 +5581,7 @@
 		(uuid "2e28b78b-c6f2-4979-972b-32229b8df671")
 	)
 	(label "GND"
-		(at 152.4 91.44 0)
+		(at 168.91 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5591,7 +5591,7 @@
 		(uuid "38149ec9-eb64-46b1-9d25-62643ec90aa0")
 	)
 	(label "BWE0"
-		(at 10.16 59.69 0)
+		(at 22.86 53.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5601,7 +5601,7 @@
 		(uuid "3aae0a0f-3732-4829-9d0f-fde849fbb017")
 	)
 	(label "B.5"
-		(at 10.16 80.01 0)
+		(at 22.86 73.66 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5611,7 +5611,7 @@
 		(uuid "3fb310da-76c3-469e-9a4e-0e371ce82ff1")
 	)
 	(label "SDA"
-		(at 57.15 90.17 0)
+		(at 69.85 83.82 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5621,7 +5621,7 @@
 		(uuid "44c6ca7a-1559-40a7-a219-635ab7b89235")
 	)
 	(label "RS-485A"
-		(at 10.16 72.39 0)
+		(at 22.86 66.04 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5631,7 +5631,7 @@
 		(uuid "46c070c0-b682-49d2-b23d-420e9ae86117")
 	)
 	(label "UART_RX"
-		(at 10.16 46.99 0)
+		(at 22.86 40.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5651,7 +5651,7 @@
 		(uuid "47e2ad1e-1785-42a1-87cc-782cee1905ba")
 	)
 	(label "3V3_Secondary"
-		(at 30.48 124.46 0)
+		(at 40.64 124.46 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5661,7 +5661,7 @@
 		(uuid "4bcc9fab-8aa3-4577-8c39-2f9b157ca4f2")
 	)
 	(label "TEMP_TELEM_2"
-		(at 48.26 57.15 0)
+		(at 60.96 50.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5681,7 +5681,7 @@
 		(uuid "5b2dcdc0-53b7-482f-bcc7-8ad9f7892b8f")
 	)
 	(label "OBC_RST"
-		(at 52.218 69.85 0)
+		(at 64.918 63.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5691,7 +5691,7 @@
 		(uuid "5e16157d-6616-43a7-95ee-0a47100a867f")
 	)
 	(label "5V_Primary"
-		(at 80.01 72.39 0)
+		(at 92.71 66.04 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5701,7 +5701,7 @@
 		(uuid "60f75dc3-3f7e-423c-893f-8e8b7f730373")
 	)
 	(label "3V3_Primary"
-		(at 10.16 124.46 0)
+		(at 20.32 124.46 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5711,7 +5711,7 @@
 		(uuid "6b005725-c3c3-4b3d-9547-a7430a2d16ea")
 	)
 	(label "SCL"
-		(at 10.16 92.71 0)
+		(at 22.86 86.36 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5721,7 +5721,7 @@
 		(uuid "6fbb9e17-8b92-4511-8ecd-a7e9d5b4c624")
 	)
 	(label "VBATT_Secondary"
-		(at 116.84 97.79 0)
+		(at 129.54 91.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5741,7 +5741,7 @@
 		(uuid "71bfff22-5e37-424d-adb4-7cc51b7cf8d1")
 	)
 	(label "3V3_Primary"
-		(at 151.13 68.58 0)
+		(at 167.64 66.04 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5751,7 +5751,7 @@
 		(uuid "7eb37d49-ce53-4fdd-831c-728b5baa9839")
 	)
 	(label "VBatt_Primary"
-		(at 104.14 124.46 0)
+		(at 114.3 124.46 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5761,7 +5761,7 @@
 		(uuid "8f0752eb-b468-4107-aae1-65f8df0fbc87")
 	)
 	(label "3V3"
-		(at 151.13 83.82 0)
+		(at 167.64 81.28 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5771,7 +5771,7 @@
 		(uuid "8ff8e54f-394e-468b-ab0b-777c57c408be")
 	)
 	(label "5V_Secondary"
-		(at 114.3 74.93 0)
+		(at 127 68.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5781,7 +5781,7 @@
 		(uuid "906dcef7-ea5d-4844-842d-59d9bd5f3c2f")
 	)
 	(label "VBatt_Secondary"
-		(at 203.2 76.2 0)
+		(at 219.71 73.66 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5791,7 +5791,7 @@
 		(uuid "9a2bd5ba-2c32-4a1f-8359-7628b386eeb7")
 	)
 	(label "5V"
-		(at 179.07 83.82 0)
+		(at 195.58 81.28 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5801,7 +5801,7 @@
 		(uuid "9d1ea8c3-baac-430f-a03d-e9a96206207f")
 	)
 	(label "5V_Primary"
-		(at 179.07 68.58 0)
+		(at 195.58 66.04 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5811,7 +5811,7 @@
 		(uuid "9f182a81-0f59-4b54-bc76-f8a2a8d6a524")
 	)
 	(label "VBATT"
-		(at 201.93 83.82 0)
+		(at 218.44 81.28 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5821,7 +5821,7 @@
 		(uuid "a02bc178-4a56-4d3b-921a-61add71e2e8d")
 	)
 	(label "3V3_Secondary"
-		(at 151.13 76.2 0)
+		(at 167.64 73.66 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5831,7 +5831,7 @@
 		(uuid "a14b2016-f572-45f3-9942-090fb2a5e0f1")
 	)
 	(label "Boot0"
-		(at 10.16 52.07 0)
+		(at 22.86 45.72 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5851,7 +5851,7 @@
 		(uuid "a86326a1-86fb-4a93-88b9-7683e17f68b0")
 	)
 	(label "5V_Secondary"
-		(at 80.01 74.93 0)
+		(at 92.71 68.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5861,7 +5861,7 @@
 		(uuid "a89419ad-9105-4f1e-92c1-dea0d42957c3")
 	)
 	(label "UART_TX"
-		(at 10.16 44.45 0)
+		(at 22.86 38.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5871,7 +5871,7 @@
 		(uuid "ae0a8f5b-01bd-415a-bea5-f90824beaf4f")
 	)
 	(label "NRST"
-		(at 10.16 49.53 0)
+		(at 22.86 43.18 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5881,7 +5881,7 @@
 		(uuid "ae789eca-1d3d-48bc-9318-5a87fd76a5e5")
 	)
 	(label "3V3_Primary"
-		(at 114.3 85.09 0)
+		(at 127 78.74 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5891,7 +5891,7 @@
 		(uuid "b1f9b98f-4451-4657-96fd-fd256318bc28")
 	)
 	(label "3V3_Primary"
-		(at 80.01 85.09 0)
+		(at 92.71 78.74 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5931,7 +5931,7 @@
 		(uuid "c673ecb9-0260-4bad-bfd0-215e35a5ebb9")
 	)
 	(label "3V3_Secondary"
-		(at 80.01 77.47 0)
+		(at 92.71 71.12 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5941,7 +5941,7 @@
 		(uuid "cd001cff-e0f1-4773-9987-a05f06b6f982")
 	)
 	(label "3V3_Secondary"
-		(at 114.3 77.47 0)
+		(at 127 71.12 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5951,7 +5951,7 @@
 		(uuid "cefde2cb-5b47-43ac-86cc-829dd0335876")
 	)
 	(label "VBATT_Primary"
-		(at 116.84 95.25 0)
+		(at 129.54 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5961,7 +5961,7 @@
 		(uuid "d28175fa-43b6-45e5-95e0-5d7707008a52")
 	)
 	(label "VBATT"
-		(at 81.28 105.41 0)
+		(at 93.98 99.06 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5971,7 +5971,7 @@
 		(uuid "dac88db7-c6a0-463b-bfe0-82d0ebc7b449")
 	)
 	(label "5V_Primary"
-		(at 57.15 124.46 0)
+		(at 67.31 124.46 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5991,7 +5991,7 @@
 		(uuid "f0a92b5b-2738-4cca-9a34-e16be36ce7f4")
 	)
 	(label "VBatt_Secondary"
-		(at 125.73 124.46 0)
+		(at 135.89 124.46 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6001,7 +6001,7 @@
 		(uuid "f7c47cc2-6fcf-4930-bbef-ce7517354271")
 	)
 	(label "5V_Secondary"
-		(at 179.07 76.2 0)
+		(at 195.58 73.66 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6011,7 +6011,7 @@
 		(uuid "fbb06e08-5afd-40a9-94a7-3bb632fddb36")
 	)
 	(label "VBATT"
-		(at 119.38 105.41 0)
+		(at 132.08 99.06 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6022,7 +6022,7 @@
 	)
 	(hierarchical_label "Vmppt"
 		(shape input)
-		(at 115.57 100.33 0)
+		(at 128.27 93.98 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6033,7 +6033,7 @@
 	)
 	(hierarchical_label "Vmppt"
 		(shape input)
-		(at 92.71 100.33 180)
+		(at 105.41 93.98 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6044,7 +6044,7 @@
 	)
 	(symbol
 		(lib_id "University of Georgia:root_0_CMP-001-0001-4_University of Georgia")
-		(at 191.77 76.2 0)
+		(at 208.28 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6054,7 +6054,7 @@
 		(dnp no)
 		(uuid "07bf07d3-ff2f-472b-976a-662b4d8f4188")
 		(property "Reference" "411"
-			(at 194.056 75.057 0)
+			(at 210.566 72.517 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6065,7 +6065,7 @@
 			)
 		)
 		(property "Value" "TPAD6R"
-			(at 194.056 79.883 0)
+			(at 210.566 77.343 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6076,7 +6076,7 @@
 			)
 		)
 		(property "Footprint" "Vault:TP06R"
-			(at 191.77 76.2 0)
+			(at 208.28 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6087,7 +6087,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 191.77 76.2 0)
+			(at 208.28 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6098,7 +6098,7 @@
 			)
 		)
 		(property "Description" "0.6mm round"
-			(at 191.77 76.2 0)
+			(at 208.28 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6109,7 +6109,7 @@
 			)
 		)
 		(property "PINS" "1"
-			(at 191.262 73.66 0)
+			(at 207.772 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6121,7 +6121,7 @@
 			)
 		)
 		(property "MIN OPERATING TEMPERATURE" ""
-			(at 191.262 73.66 0)
+			(at 207.772 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6133,7 +6133,7 @@
 			)
 		)
 		(property "MOUNTING TECHNOLOGY" ""
-			(at 191.262 73.66 0)
+			(at 207.772 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6145,7 +6145,7 @@
 			)
 		)
 		(property "MAX OPERATING TEMPERATURE" ""
-			(at 191.262 73.66 0)
+			(at 207.772 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6157,7 +6157,7 @@
 			)
 		)
 		(property "CASE/PACKAGE" ""
-			(at 191.262 73.66 0)
+			(at 207.772 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6169,7 +6169,7 @@
 			)
 		)
 		(property "ROHS COMPLIANT" ""
-			(at 191.262 73.66 0)
+			(at 207.772 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6181,7 +6181,7 @@
 			)
 		)
 		(property "CODE_IPC" ""
-			(at 191.77 76.2 0)
+			(at 208.28 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6192,7 +6192,7 @@
 			)
 		)
 		(property "CODE_JEDEC" ""
-			(at 191.77 76.2 0)
+			(at 208.28 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6203,7 +6203,7 @@
 			)
 		)
 		(property "COMPTYPE" ""
-			(at 191.77 76.2 0)
+			(at 208.28 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6214,7 +6214,7 @@
 			)
 		)
 		(property "HIGH-RELIABILITY" ""
-			(at 191.77 76.2 0)
+			(at 208.28 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6225,7 +6225,7 @@
 			)
 		)
 		(property "PACKAGETOPMARKING" ""
-			(at 191.77 76.2 0)
+			(at 208.28 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6236,7 +6236,7 @@
 			)
 		)
 		(property "PINCOUNT" ""
-			(at 191.77 76.2 0)
+			(at 208.28 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6247,7 +6247,7 @@
 			)
 		)
 		(property "POWERWISE" ""
-			(at 191.77 76.2 0)
+			(at 208.28 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6258,7 +6258,7 @@
 			)
 		)
 		(property "RESISTANCE TOLERANCE" ""
-			(at 191.77 76.2 0)
+			(at 208.28 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6282,7 +6282,7 @@
 	)
 	(symbol
 		(lib_id "Altium Content Vault:root_1_1029c3af85768c4190bb7ad29bc67b5_Altium Content Vault")
-		(at 106.68 142.24 0)
+		(at 116.84 142.24 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6292,7 +6292,7 @@
 		(dnp no)
 		(uuid "1c4ede20-f0ca-437e-83d2-7601a59ad997")
 		(property "Reference" "RLED1"
-			(at 108.204 131.064 0)
+			(at 118.364 131.064 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6303,7 +6303,7 @@
 			)
 		)
 		(property "Value" "430"
-			(at 108.204 133.604 0)
+			(at 118.364 133.604 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6314,7 +6314,7 @@
 			)
 		)
 		(property "Footprint" "Vault:FP-CRCW0603-e3-IPC_B"
-			(at 106.68 142.24 0)
+			(at 116.84 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6325,7 +6325,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 142.24 0)
+			(at 116.84 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6336,7 +6336,7 @@
 			)
 		)
 		(property "Description" "RES Thick Film, 430Ω, 1%, 0.1W, 100ppm/°C, 0603\r\nCRCW0603430RFKEA"
-			(at 106.68 142.24 0)
+			(at 116.84 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6347,7 +6347,7 @@
 			)
 		)
 		(property "RADIATION HARDENING" "No"
-			(at 105.156 123.952 0)
+			(at 115.316 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6359,7 +6359,7 @@
 			)
 		)
 		(property "WIDTH" "0.033inch"
-			(at 105.156 123.952 0)
+			(at 115.316 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6371,7 +6371,7 @@
 			)
 		)
 		(property "MAX OPERATING TEMPERATURE" "155°C"
-			(at 105.156 123.952 0)
+			(at 115.316 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6383,7 +6383,7 @@
 			)
 		)
 		(property "POWER RATING" "100mW"
-			(at 105.156 123.952 0)
+			(at 115.316 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6395,7 +6395,7 @@
 			)
 		)
 		(property "HEIGHT" "0.45mm"
-			(at 105.156 123.952 0)
+			(at 115.316 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6407,7 +6407,7 @@
 			)
 		)
 		(property "TEMPERATURE COEFFICIENT" "100ppm/°C"
-			(at 105.156 123.952 0)
+			(at 115.316 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6419,7 +6419,7 @@
 			)
 		)
 		(property "VOLTAGE RATING" "75V"
-			(at 105.156 123.952 0)
+			(at 115.316 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6431,7 +6431,7 @@
 			)
 		)
 		(property "RESISTANCE" "430R"
-			(at 105.156 123.952 0)
+			(at 115.316 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6443,7 +6443,7 @@
 			)
 		)
 		(property "NUMBER OF TERMINATIONS" "2"
-			(at 105.156 123.952 0)
+			(at 115.316 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6455,7 +6455,7 @@
 			)
 		)
 		(property "PACKAGE QUANTITY" "10"
-			(at 105.156 123.952 0)
+			(at 115.316 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6467,7 +6467,7 @@
 			)
 		)
 		(property "COMPOSITION" "Thick Film"
-			(at 105.156 123.952 0)
+			(at 115.316 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6479,7 +6479,7 @@
 			)
 		)
 		(property "MOUNT" "Surface Mount"
-			(at 105.156 123.952 0)
+			(at 115.316 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6491,7 +6491,7 @@
 			)
 		)
 		(property "CONTACT PLATING" "Tin"
-			(at 105.156 123.952 0)
+			(at 115.316 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6503,7 +6503,7 @@
 			)
 		)
 		(property "TOLERANCE" "1%"
-			(at 105.156 123.952 0)
+			(at 115.316 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6515,7 +6515,7 @@
 			)
 		)
 		(property "VOLTAGE RATING (DC)" "75V"
-			(at 105.156 123.952 0)
+			(at 115.316 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6527,7 +6527,7 @@
 			)
 		)
 		(property "CASE/PACKAGE" "0603"
-			(at 105.156 123.952 0)
+			(at 115.316 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6539,7 +6539,7 @@
 			)
 		)
 		(property "FEATURES" "Automotive AEC-Q200"
-			(at 105.156 123.952 0)
+			(at 115.316 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6551,7 +6551,7 @@
 			)
 		)
 		(property "CASE CODE (IMPERIAL)" "0603"
-			(at 105.156 123.952 0)
+			(at 115.316 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6563,7 +6563,7 @@
 			)
 		)
 		(property "DEPTH" "0.85mm"
-			(at 105.156 123.952 0)
+			(at 115.316 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6575,7 +6575,7 @@
 			)
 		)
 		(property "TERMINATION" "SMD/SMT"
-			(at 105.156 123.952 0)
+			(at 115.316 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6587,7 +6587,7 @@
 			)
 		)
 		(property "PACKAGING" "Tape and Reel"
-			(at 105.156 123.952 0)
+			(at 115.316 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6599,7 +6599,7 @@
 			)
 		)
 		(property "MIN OPERATING TEMPERATURE" "-55°C"
-			(at 105.156 123.952 0)
+			(at 115.316 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6611,7 +6611,7 @@
 			)
 		)
 		(property "WEIGHT" "7.1E-05oz"
-			(at 105.156 123.952 0)
+			(at 115.316 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6623,7 +6623,7 @@
 			)
 		)
 		(property "CASE CODE (METRIC)" "1608"
-			(at 105.156 123.952 0)
+			(at 115.316 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6635,7 +6635,7 @@
 			)
 		)
 		(property "NUMBER OF PINS" "2"
-			(at 105.156 123.952 0)
+			(at 115.316 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6647,7 +6647,7 @@
 			)
 		)
 		(property "MILITARY STANDARD" "Not"
-			(at 105.156 123.952 0)
+			(at 115.316 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6659,7 +6659,7 @@
 			)
 		)
 		(property "LEAD FREE" "Lead Free"
-			(at 105.156 123.952 0)
+			(at 115.316 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6671,7 +6671,7 @@
 			)
 		)
 		(property "LENGTH" "1.55mm"
-			(at 105.156 123.952 0)
+			(at 115.316 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6683,7 +6683,7 @@
 			)
 		)
 		(property "WORKING VOLTAGE" "75V"
-			(at 105.156 123.952 0)
+			(at 115.316 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6695,7 +6695,7 @@
 			)
 		)
 		(property "MAX POWER DISSIPATION" "100mW"
-			(at 105.156 123.952 0)
+			(at 115.316 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6707,7 +6707,7 @@
 			)
 		)
 		(property "CODE_IPC" ""
-			(at 106.68 142.24 0)
+			(at 116.84 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6718,7 +6718,7 @@
 			)
 		)
 		(property "CODE_JEDEC" ""
-			(at 106.68 142.24 0)
+			(at 116.84 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6729,7 +6729,7 @@
 			)
 		)
 		(property "COMPTYPE" ""
-			(at 106.68 142.24 0)
+			(at 116.84 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6740,7 +6740,7 @@
 			)
 		)
 		(property "HIGH-RELIABILITY" ""
-			(at 106.68 142.24 0)
+			(at 116.84 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6751,7 +6751,7 @@
 			)
 		)
 		(property "PACKAGETOPMARKING" ""
-			(at 106.68 142.24 0)
+			(at 116.84 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6762,7 +6762,7 @@
 			)
 		)
 		(property "PINCOUNT" ""
-			(at 106.68 142.24 0)
+			(at 116.84 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6773,7 +6773,7 @@
 			)
 		)
 		(property "POWERWISE" ""
-			(at 106.68 142.24 0)
+			(at 116.84 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6784,7 +6784,7 @@
 			)
 		)
 		(property "RESISTANCE TOLERANCE" ""
-			(at 106.68 142.24 0)
+			(at 116.84 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6811,7 +6811,7 @@
 	)
 	(symbol
 		(lib_id "Altium Content Vault:root_1_RES-2_Altium Content Vault")
-		(at 33.02 134.62 0)
+		(at 43.18 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6821,7 +6821,7 @@
 		(dnp no)
 		(uuid "243559ec-22c7-4833-8c98-7d75918b612b")
 		(property "Reference" "RLED6"
-			(at 33.782 131.826 0)
+			(at 43.942 131.826 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6832,7 +6832,7 @@
 			)
 		)
 		(property "Value" "150"
-			(at 33.782 134.366 0)
+			(at 43.942 134.366 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6843,7 +6843,7 @@
 			)
 		)
 		(property "Footprint" "Vault:RESC1608X55X25ML10T15"
-			(at 33.02 134.62 0)
+			(at 43.18 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6854,7 +6854,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 33.02 134.62 0)
+			(at 43.18 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6865,7 +6865,7 @@
 			)
 		)
 		(property "Description" "Chip Resistor, 150 Ohm, +/- 1%, 0.1 W, -55 to 155 degC, 0603 (1608 Metric), RoHS, Tape and Reel\r\nRC0603FR-07150RL"
-			(at 33.02 134.62 0)
+			(at 43.18 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6876,7 +6876,7 @@
 			)
 		)
 		(property "VIEWING ANGLE" "20 degrees"
-			(at 32.258 126.492 0)
+			(at 42.418 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6888,7 +6888,7 @@
 			)
 		)
 		(property "PACKAGEREFERENCE" "0603"
-			(at 32.258 126.492 0)
+			(at 42.418 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6900,7 +6900,7 @@
 			)
 		)
 		(property "LUMINOUS INTENSITY" "200 mcd"
-			(at 32.258 126.492 0)
+			(at 42.418 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6912,7 +6912,7 @@
 			)
 		)
 		(property "CAS~{E}PACKAGE" "Radial"
-			(at 32.258 126.492 0)
+			(at 42.418 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6924,7 +6924,7 @@
 			)
 		)
 		(property "PACKAGEDESCRIPTION" "2-Pin Surface Mount Device, Body 1.6 x 0.8 mm"
-			(at 32.258 126.492 0)
+			(at 42.418 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6936,7 +6936,7 @@
 			)
 		)
 		(property "PACKAGE QUANTITY" "1000"
-			(at 32.258 126.492 0)
+			(at 42.418 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6948,7 +6948,7 @@
 			)
 		)
 		(property "LENS STYLE" "Clear"
-			(at 32.258 126.492 0)
+			(at 42.418 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6960,7 +6960,7 @@
 			)
 		)
 		(property "PACKAGING" "Bulk"
-			(at 32.258 126.492 0)
+			(at 42.418 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6972,7 +6972,7 @@
 			)
 		)
 		(property "NOMINAL VF" "2.2 V"
-			(at 32.258 126.492 0)
+			(at 42.418 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6984,7 +6984,7 @@
 			)
 		)
 		(property "DATASHEETVERSION" "Rev. 4, 02/2016"
-			(at 32.258 126.492 0)
+			(at 42.418 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6996,7 +6996,7 @@
 			)
 		)
 		(property "COMPONENTLINK2URL" "http://www.yageo.com/documents/recent/PYu-RC_Group_51_RoHS_L_04.pdf"
-			(at 32.258 126.492 0)
+			(at 42.418 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7008,7 +7008,7 @@
 			)
 		)
 		(property "COMPONENTLINK1DESCRIPTION" "Manufacturer URL"
-			(at 32.258 126.492 0)
+			(at 42.418 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7020,7 +7020,7 @@
 			)
 		)
 		(property "HEIGHT" "8.6 mm"
-			(at 32.258 126.492 0)
+			(at 42.418 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7032,7 +7032,7 @@
 			)
 		)
 		(property "ILLUMINATION COLOUR" "Green"
-			(at 32.258 126.492 0)
+			(at 42.418 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7044,7 +7044,7 @@
 			)
 		)
 		(property "COMPONENTLINK2DESCRIPTION" "Datasheet"
-			(at 32.258 126.492 0)
+			(at 42.418 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7056,7 +7056,7 @@
 			)
 		)
 		(property "MOUNT" "Through Hole"
-			(at 32.258 126.492 0)
+			(at 42.418 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7068,7 +7068,7 @@
 			)
 		)
 		(property "COLOUR" "Green"
-			(at 32.258 126.492 0)
+			(at 42.418 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7080,7 +7080,7 @@
 			)
 		)
 		(property "ROHSCOMPLIANT" "true"
-			(at 32.258 126.492 0)
+			(at 42.418 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7092,7 +7092,7 @@
 			)
 		)
 		(property "COMPONENTLINK1URL" "http://www.yageo.com/"
-			(at 32.258 126.492 0)
+			(at 42.418 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7104,7 +7104,7 @@
 			)
 		)
 		(property "FORWARD VOLTAGE" "2.2 V"
-			(at 32.258 126.492 0)
+			(at 42.418 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7116,7 +7116,7 @@
 			)
 		)
 		(property "CODE_IPC" ""
-			(at 33.02 134.62 0)
+			(at 43.18 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7127,7 +7127,7 @@
 			)
 		)
 		(property "CODE_JEDEC" ""
-			(at 33.02 134.62 0)
+			(at 43.18 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7138,7 +7138,7 @@
 			)
 		)
 		(property "COMPTYPE" ""
-			(at 33.02 134.62 0)
+			(at 43.18 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7149,7 +7149,7 @@
 			)
 		)
 		(property "HIGH-RELIABILITY" ""
-			(at 33.02 134.62 0)
+			(at 43.18 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7160,7 +7160,7 @@
 			)
 		)
 		(property "PACKAGETOPMARKING" ""
-			(at 33.02 134.62 0)
+			(at 43.18 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7171,7 +7171,7 @@
 			)
 		)
 		(property "PINCOUNT" ""
-			(at 33.02 134.62 0)
+			(at 43.18 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7182,7 +7182,7 @@
 			)
 		)
 		(property "POWERWISE" ""
-			(at 33.02 134.62 0)
+			(at 43.18 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7193,7 +7193,7 @@
 			)
 		)
 		(property "RESISTANCE TOLERANCE" ""
-			(at 33.02 134.62 0)
+			(at 43.18 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7220,7 +7220,7 @@
 	)
 	(symbol
 		(lib_id "LEARNSAT_POBOY_v3.2.0-altium-import:GND_POWER_GROUND")
-		(at 76.2 82.55 0)
+		(at 88.9 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7230,7 +7230,7 @@
 		(dnp no)
 		(uuid "24d7ba04-14f9-421a-a0f2-b2654f9ad238")
 		(property "Reference" "#PWR0117"
-			(at 76.2 82.55 0)
+			(at 88.9 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7241,7 +7241,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 76.2 88.9 0)
+			(at 88.9 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7251,7 +7251,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 76.2 82.55 0)
+			(at 88.9 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7261,7 +7261,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 82.55 0)
+			(at 88.9 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7271,7 +7271,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 76.2 82.55 0)
+			(at 88.9 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7294,7 +7294,7 @@
 	)
 	(symbol
 		(lib_id "LEARNSAT_POBOY_v3.2.0-altium-import:GND_POWER_GROUND")
-		(at 152.4 92.71 0)
+		(at 168.91 90.17 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7304,7 +7304,7 @@
 		(dnp no)
 		(uuid "2592d00b-0535-40bc-914c-59d815fd0aee")
 		(property "Reference" "#PWR0127"
-			(at 152.4 92.71 0)
+			(at 168.91 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7315,7 +7315,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 152.4 99.06 0)
+			(at 168.91 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7325,7 +7325,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 152.4 92.71 0)
+			(at 168.91 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7335,7 +7335,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 152.4 92.71 0)
+			(at 168.91 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7345,7 +7345,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 152.4 92.71 0)
+			(at 168.91 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7442,7 +7442,7 @@
 	)
 	(symbol
 		(lib_id "Altium Content Vault:root_1_1029c3af85768c4190bb7ad29bc67b5_Altium Content Vault")
-		(at 128.27 142.24 0)
+		(at 138.43 142.24 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7452,7 +7452,7 @@
 		(dnp no)
 		(uuid "330ed3c4-5fca-484f-8c6d-442c89e1a6ba")
 		(property "Reference" "RLED4"
-			(at 129.794 131.064 0)
+			(at 139.954 131.064 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7463,7 +7463,7 @@
 			)
 		)
 		(property "Value" "430"
-			(at 129.794 133.604 0)
+			(at 139.954 133.604 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7474,7 +7474,7 @@
 			)
 		)
 		(property "Footprint" "Vault:FP-CRCW0603-e3-IPC_B"
-			(at 128.27 142.24 0)
+			(at 138.43 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7485,7 +7485,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 128.27 142.24 0)
+			(at 138.43 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7496,7 +7496,7 @@
 			)
 		)
 		(property "Description" "RES Thick Film, 430Ω, 1%, 0.1W, 100ppm/°C, 0603\r\nCRCW0603430RFKEA"
-			(at 128.27 142.24 0)
+			(at 138.43 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7507,7 +7507,7 @@
 			)
 		)
 		(property "RADIATION HARDENING" "No"
-			(at 126.746 123.952 0)
+			(at 136.906 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7519,7 +7519,7 @@
 			)
 		)
 		(property "WIDTH" "0.033inch"
-			(at 126.746 123.952 0)
+			(at 136.906 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7531,7 +7531,7 @@
 			)
 		)
 		(property "MAX OPERATING TEMPERATURE" "155°C"
-			(at 126.746 123.952 0)
+			(at 136.906 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7543,7 +7543,7 @@
 			)
 		)
 		(property "POWER RATING" "100mW"
-			(at 126.746 123.952 0)
+			(at 136.906 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7555,7 +7555,7 @@
 			)
 		)
 		(property "HEIGHT" "0.45mm"
-			(at 126.746 123.952 0)
+			(at 136.906 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7567,7 +7567,7 @@
 			)
 		)
 		(property "TEMPERATURE COEFFICIENT" "100ppm/°C"
-			(at 126.746 123.952 0)
+			(at 136.906 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7579,7 +7579,7 @@
 			)
 		)
 		(property "VOLTAGE RATING" "75V"
-			(at 126.746 123.952 0)
+			(at 136.906 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7591,7 +7591,7 @@
 			)
 		)
 		(property "RESISTANCE" "430R"
-			(at 126.746 123.952 0)
+			(at 136.906 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7603,7 +7603,7 @@
 			)
 		)
 		(property "NUMBER OF TERMINATIONS" "2"
-			(at 126.746 123.952 0)
+			(at 136.906 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7615,7 +7615,7 @@
 			)
 		)
 		(property "PACKAGE QUANTITY" "10"
-			(at 126.746 123.952 0)
+			(at 136.906 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7627,7 +7627,7 @@
 			)
 		)
 		(property "COMPOSITION" "Thick Film"
-			(at 126.746 123.952 0)
+			(at 136.906 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7639,7 +7639,7 @@
 			)
 		)
 		(property "MOUNT" "Surface Mount"
-			(at 126.746 123.952 0)
+			(at 136.906 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7651,7 +7651,7 @@
 			)
 		)
 		(property "CONTACT PLATING" "Tin"
-			(at 126.746 123.952 0)
+			(at 136.906 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7663,7 +7663,7 @@
 			)
 		)
 		(property "TOLERANCE" "1%"
-			(at 126.746 123.952 0)
+			(at 136.906 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7675,7 +7675,7 @@
 			)
 		)
 		(property "VOLTAGE RATING (DC)" "75V"
-			(at 126.746 123.952 0)
+			(at 136.906 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7687,7 +7687,7 @@
 			)
 		)
 		(property "CASE/PACKAGE" "0603"
-			(at 126.746 123.952 0)
+			(at 136.906 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7699,7 +7699,7 @@
 			)
 		)
 		(property "FEATURES" "Automotive AEC-Q200"
-			(at 126.746 123.952 0)
+			(at 136.906 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7711,7 +7711,7 @@
 			)
 		)
 		(property "CASE CODE (IMPERIAL)" "0603"
-			(at 126.746 123.952 0)
+			(at 136.906 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7723,7 +7723,7 @@
 			)
 		)
 		(property "DEPTH" "0.85mm"
-			(at 126.746 123.952 0)
+			(at 136.906 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7735,7 +7735,7 @@
 			)
 		)
 		(property "TERMINATION" "SMD/SMT"
-			(at 126.746 123.952 0)
+			(at 136.906 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7747,7 +7747,7 @@
 			)
 		)
 		(property "PACKAGING" "Tape and Reel"
-			(at 126.746 123.952 0)
+			(at 136.906 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7759,7 +7759,7 @@
 			)
 		)
 		(property "MIN OPERATING TEMPERATURE" "-55°C"
-			(at 126.746 123.952 0)
+			(at 136.906 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7771,7 +7771,7 @@
 			)
 		)
 		(property "WEIGHT" "7.1E-05oz"
-			(at 126.746 123.952 0)
+			(at 136.906 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7783,7 +7783,7 @@
 			)
 		)
 		(property "CASE CODE (METRIC)" "1608"
-			(at 126.746 123.952 0)
+			(at 136.906 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7795,7 +7795,7 @@
 			)
 		)
 		(property "NUMBER OF PINS" "2"
-			(at 126.746 123.952 0)
+			(at 136.906 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7807,7 +7807,7 @@
 			)
 		)
 		(property "MILITARY STANDARD" "Not"
-			(at 126.746 123.952 0)
+			(at 136.906 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7819,7 +7819,7 @@
 			)
 		)
 		(property "LEAD FREE" "Lead Free"
-			(at 126.746 123.952 0)
+			(at 136.906 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7831,7 +7831,7 @@
 			)
 		)
 		(property "LENGTH" "1.55mm"
-			(at 126.746 123.952 0)
+			(at 136.906 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7843,7 +7843,7 @@
 			)
 		)
 		(property "WORKING VOLTAGE" "75V"
-			(at 126.746 123.952 0)
+			(at 136.906 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7855,7 +7855,7 @@
 			)
 		)
 		(property "MAX POWER DISSIPATION" "100mW"
-			(at 126.746 123.952 0)
+			(at 136.906 123.952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7867,7 +7867,7 @@
 			)
 		)
 		(property "CODE_IPC" ""
-			(at 128.27 142.24 0)
+			(at 138.43 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7878,7 +7878,7 @@
 			)
 		)
 		(property "CODE_JEDEC" ""
-			(at 128.27 142.24 0)
+			(at 138.43 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7889,7 +7889,7 @@
 			)
 		)
 		(property "COMPTYPE" ""
-			(at 128.27 142.24 0)
+			(at 138.43 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7900,7 +7900,7 @@
 			)
 		)
 		(property "HIGH-RELIABILITY" ""
-			(at 128.27 142.24 0)
+			(at 138.43 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7911,7 +7911,7 @@
 			)
 		)
 		(property "PACKAGETOPMARKING" ""
-			(at 128.27 142.24 0)
+			(at 138.43 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7922,7 +7922,7 @@
 			)
 		)
 		(property "PINCOUNT" ""
-			(at 128.27 142.24 0)
+			(at 138.43 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7933,7 +7933,7 @@
 			)
 		)
 		(property "POWERWISE" ""
-			(at 128.27 142.24 0)
+			(at 138.43 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7944,7 +7944,7 @@
 			)
 		)
 		(property "RESISTANCE TOLERANCE" ""
-			(at 128.27 142.24 0)
+			(at 138.43 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7971,7 +7971,7 @@
 	)
 	(symbol
 		(lib_id "University of Georgia:root_0_CMP-001-0001-4_University of Georgia")
-		(at 219.71 76.2 0)
+		(at 236.22 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7981,7 +7981,7 @@
 		(dnp no)
 		(uuid "423f843d-5343-4b43-b9fa-1f80e1cf34d5")
 		(property "Reference" "VBATTS1"
-			(at 221.996 75.057 0)
+			(at 238.506 72.517 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7992,7 +7992,7 @@
 			)
 		)
 		(property "Value" "TPAD6R"
-			(at 221.996 79.883 0)
+			(at 238.506 77.343 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8003,7 +8003,7 @@
 			)
 		)
 		(property "Footprint" "Vault:TP06R"
-			(at 219.71 76.2 0)
+			(at 236.22 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8014,7 +8014,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 219.71 76.2 0)
+			(at 236.22 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8025,7 +8025,7 @@
 			)
 		)
 		(property "Description" "0.6mm round"
-			(at 219.71 76.2 0)
+			(at 236.22 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8036,7 +8036,7 @@
 			)
 		)
 		(property "PINS" "1"
-			(at 219.202 73.66 0)
+			(at 235.712 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8048,7 +8048,7 @@
 			)
 		)
 		(property "MIN OPERATING TEMPERATURE" ""
-			(at 219.202 73.66 0)
+			(at 235.712 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8060,7 +8060,7 @@
 			)
 		)
 		(property "MOUNTING TECHNOLOGY" ""
-			(at 219.202 73.66 0)
+			(at 235.712 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8072,7 +8072,7 @@
 			)
 		)
 		(property "MAX OPERATING TEMPERATURE" ""
-			(at 219.202 73.66 0)
+			(at 235.712 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8084,7 +8084,7 @@
 			)
 		)
 		(property "CASE/PACKAGE" ""
-			(at 219.202 73.66 0)
+			(at 235.712 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8096,7 +8096,7 @@
 			)
 		)
 		(property "ROHS COMPLIANT" ""
-			(at 219.202 73.66 0)
+			(at 235.712 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8108,7 +8108,7 @@
 			)
 		)
 		(property "CODE_IPC" ""
-			(at 219.71 76.2 0)
+			(at 236.22 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8119,7 +8119,7 @@
 			)
 		)
 		(property "CODE_JEDEC" ""
-			(at 219.71 76.2 0)
+			(at 236.22 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8130,7 +8130,7 @@
 			)
 		)
 		(property "COMPTYPE" ""
-			(at 219.71 76.2 0)
+			(at 236.22 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8141,7 +8141,7 @@
 			)
 		)
 		(property "HIGH-RELIABILITY" ""
-			(at 219.71 76.2 0)
+			(at 236.22 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8152,7 +8152,7 @@
 			)
 		)
 		(property "PACKAGETOPMARKING" ""
-			(at 219.71 76.2 0)
+			(at 236.22 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8163,7 +8163,7 @@
 			)
 		)
 		(property "PINCOUNT" ""
-			(at 219.71 76.2 0)
+			(at 236.22 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8174,7 +8174,7 @@
 			)
 		)
 		(property "POWERWISE" ""
-			(at 219.71 76.2 0)
+			(at 236.22 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8185,7 +8185,7 @@
 			)
 		)
 		(property "RESISTANCE TOLERANCE" ""
-			(at 219.71 76.2 0)
+			(at 236.22 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8209,7 +8209,7 @@
 	)
 	(symbol
 		(lib_id "Altium Content Vault:root_3_8706943c75ba83719d021d2fdc84c58_Altium Content Vault")
-		(at 128.27 139.7 0)
+		(at 138.43 139.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8219,7 +8219,7 @@
 		(dnp no)
 		(uuid "431170a3-3a58-41c2-87c8-111e4bcc1b92")
 		(property "Reference" "LED3"
-			(at 134.112 146.304 0)
+			(at 144.272 146.304 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8230,7 +8230,7 @@
 			)
 		)
 		(property "Value" "HSMS-C150"
-			(at 134.112 148.844 0)
+			(at 144.272 148.844 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8241,7 +8241,7 @@
 			)
 		)
 		(property "Footprint" "Vault:FP-HSMS-C150-MFG"
-			(at 128.27 139.7 0)
+			(at 138.43 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8252,7 +8252,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 128.27 139.7 0)
+			(at 138.43 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8263,7 +8263,7 @@
 			)
 		)
 		(property "Description" "LED RED DIFFUSED CHIP SMD"
-			(at 128.27 139.7 0)
+			(at 138.43 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8274,7 +8274,7 @@
 			)
 		)
 		(property "NUMBER OF PINS" "2"
-			(at 125.476 139.192 0)
+			(at 135.636 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8286,7 +8286,7 @@
 			)
 		)
 		(property "COLOR" "Red"
-			(at 125.476 139.192 0)
+			(at 135.636 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8298,7 +8298,7 @@
 			)
 		)
 		(property "LEAD FREE" "Lead Free"
-			(at 125.476 139.192 0)
+			(at 135.636 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8310,7 +8310,7 @@
 			)
 		)
 		(property "LUMINOUS INTENSITY" "10mcd"
-			(at 125.476 139.192 0)
+			(at 135.636 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8322,7 +8322,7 @@
 			)
 		)
 		(property "POWER DISSIPATION" "65mW"
-			(at 125.476 139.192 0)
+			(at 135.636 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8334,7 +8334,7 @@
 			)
 		)
 		(property "VIEWING ANGLE" "170°"
-			(at 125.476 139.192 0)
+			(at 135.636 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8346,7 +8346,7 @@
 			)
 		)
 		(property "WIDTH" "1.6mm"
-			(at 125.476 139.192 0)
+			(at 135.636 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8358,7 +8358,7 @@
 			)
 		)
 		(property "LENGTH" "3.2mm"
-			(at 125.476 139.192 0)
+			(at 135.636 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8370,7 +8370,7 @@
 			)
 		)
 		(property "REACH SVHC" "No SVHC"
-			(at 125.476 139.192 0)
+			(at 135.636 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8382,7 +8382,7 @@
 			)
 		)
 		(property "HEIGHT" "1.1mm"
-			(at 125.476 139.192 0)
+			(at 135.636 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8394,7 +8394,7 @@
 			)
 		)
 		(property "DEPTH" "1.6mm"
-			(at 125.476 139.192 0)
+			(at 135.636 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8406,7 +8406,7 @@
 			)
 		)
 		(property "POWER RATING" "65mW"
-			(at 125.476 139.192 0)
+			(at 135.636 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8418,7 +8418,7 @@
 			)
 		)
 		(property "NUMBER OF ELEMENTS" "1"
-			(at 125.476 139.192 0)
+			(at 135.636 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8430,7 +8430,7 @@
 			)
 		)
 		(property "FORWARD CURRENT" "20mA"
-			(at 125.476 139.192 0)
+			(at 135.636 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8442,7 +8442,7 @@
 			)
 		)
 		(property "LENS COLOR" "White"
-			(at 125.476 139.192 0)
+			(at 135.636 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8454,7 +8454,7 @@
 			)
 		)
 		(property "LENS STYLE" "Rectangular"
-			(at 125.476 139.192 0)
+			(at 135.636 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8466,7 +8466,7 @@
 			)
 		)
 		(property "WAVELENGTH" "626nm"
-			(at 125.476 139.192 0)
+			(at 135.636 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8478,7 +8478,7 @@
 			)
 		)
 		(property "PACKAGE QUANTITY" "1"
-			(at 125.476 139.192 0)
+			(at 135.636 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8490,7 +8490,7 @@
 			)
 		)
 		(property "ILLUMINATION COLOR" "Red"
-			(at 125.476 139.192 0)
+			(at 135.636 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8502,7 +8502,7 @@
 			)
 		)
 		(property "RADIATION HARDENING" "No"
-			(at 125.476 139.192 0)
+			(at 135.636 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8514,7 +8514,7 @@
 			)
 		)
 		(property "FORWARD VOLTAGE" "2.1V"
-			(at 125.476 139.192 0)
+			(at 135.636 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8526,7 +8526,7 @@
 			)
 		)
 		(property "CASE CODE (IMPERIAL)" "1206"
-			(at 125.476 139.192 0)
+			(at 135.636 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8538,7 +8538,7 @@
 			)
 		)
 		(property "MAX OPERATING TEMPERATURE" "85°C"
-			(at 125.476 139.192 0)
+			(at 135.636 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8550,7 +8550,7 @@
 			)
 		)
 		(property "TEST CURRENT" "20mA"
-			(at 125.476 139.192 0)
+			(at 135.636 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8562,7 +8562,7 @@
 			)
 		)
 		(property "CASE/PACKAGE" "1206"
-			(at 125.476 139.192 0)
+			(at 135.636 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8574,7 +8574,7 @@
 			)
 		)
 		(property "LENS TRANSPARENCY" "Diffused"
-			(at 125.476 139.192 0)
+			(at 135.636 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8586,7 +8586,7 @@
 			)
 		)
 		(property "NUMBER OF LEDS" "1"
-			(at 125.476 139.192 0)
+			(at 135.636 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8598,7 +8598,7 @@
 			)
 		)
 		(property "REVERSE VOLTAGE" "5V"
-			(at 125.476 139.192 0)
+			(at 135.636 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8610,7 +8610,7 @@
 			)
 		)
 		(property "PACKAGING" "Tape and Reel"
-			(at 125.476 139.192 0)
+			(at 135.636 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8622,7 +8622,7 @@
 			)
 		)
 		(property "MOUNT" "Surface Mount"
-			(at 125.476 139.192 0)
+			(at 135.636 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8634,7 +8634,7 @@
 			)
 		)
 		(property "MIN OPERATING TEMPERATURE" "-40°C"
-			(at 125.476 139.192 0)
+			(at 135.636 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8646,7 +8646,7 @@
 			)
 		)
 		(property "CASE CODE (METRIC)" "3216"
-			(at 125.476 139.192 0)
+			(at 135.636 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8658,7 +8658,7 @@
 			)
 		)
 		(property "DOMINANT WAVELENGTH" "626nm"
-			(at 125.476 139.192 0)
+			(at 135.636 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8670,7 +8670,7 @@
 			)
 		)
 		(property "CODE_IPC" ""
-			(at 128.27 139.7 0)
+			(at 138.43 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8681,7 +8681,7 @@
 			)
 		)
 		(property "CODE_JEDEC" ""
-			(at 128.27 139.7 0)
+			(at 138.43 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8692,7 +8692,7 @@
 			)
 		)
 		(property "COMPTYPE" ""
-			(at 128.27 139.7 0)
+			(at 138.43 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8703,7 +8703,7 @@
 			)
 		)
 		(property "HIGH-RELIABILITY" ""
-			(at 128.27 139.7 0)
+			(at 138.43 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8714,7 +8714,7 @@
 			)
 		)
 		(property "PACKAGETOPMARKING" ""
-			(at 128.27 139.7 0)
+			(at 138.43 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8725,7 +8725,7 @@
 			)
 		)
 		(property "PINCOUNT" ""
-			(at 128.27 139.7 0)
+			(at 138.43 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8736,7 +8736,7 @@
 			)
 		)
 		(property "POWERWISE" ""
-			(at 128.27 139.7 0)
+			(at 138.43 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8747,7 +8747,7 @@
 			)
 		)
 		(property "RESISTANCE TOLERANCE" ""
-			(at 128.27 139.7 0)
+			(at 138.43 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8848,7 +8848,7 @@
 	)
 	(symbol
 		(lib_id "University of Georgia:root_0_CMP-001-0001-4_University of Georgia")
-		(at 166.37 91.44 0)
+		(at 182.88 88.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8858,7 +8858,7 @@
 		(dnp no)
 		(uuid "54465ac4-cfb0-4d55-af1d-e079cf2e614b")
 		(property "Reference" "GND1"
-			(at 168.656 90.297 0)
+			(at 185.166 87.757 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8869,7 +8869,7 @@
 			)
 		)
 		(property "Value" "TPAD6R"
-			(at 168.656 95.123 0)
+			(at 185.166 92.583 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8880,7 +8880,7 @@
 			)
 		)
 		(property "Footprint" "Vault:TP06R"
-			(at 166.37 91.44 0)
+			(at 182.88 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8891,7 +8891,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 166.37 91.44 0)
+			(at 182.88 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8902,7 +8902,7 @@
 			)
 		)
 		(property "Description" "0.6mm round"
-			(at 166.37 91.44 0)
+			(at 182.88 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8913,7 +8913,7 @@
 			)
 		)
 		(property "PINS" "1"
-			(at 165.862 88.9 0)
+			(at 182.372 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8925,7 +8925,7 @@
 			)
 		)
 		(property "MIN OPERATING TEMPERATURE" ""
-			(at 165.862 88.9 0)
+			(at 182.372 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8937,7 +8937,7 @@
 			)
 		)
 		(property "MOUNTING TECHNOLOGY" ""
-			(at 165.862 88.9 0)
+			(at 182.372 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8949,7 +8949,7 @@
 			)
 		)
 		(property "MAX OPERATING TEMPERATURE" ""
-			(at 165.862 88.9 0)
+			(at 182.372 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8961,7 +8961,7 @@
 			)
 		)
 		(property "CASE/PACKAGE" ""
-			(at 165.862 88.9 0)
+			(at 182.372 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8973,7 +8973,7 @@
 			)
 		)
 		(property "ROHS COMPLIANT" ""
-			(at 165.862 88.9 0)
+			(at 182.372 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8985,7 +8985,7 @@
 			)
 		)
 		(property "CODE_IPC" ""
-			(at 166.37 91.44 0)
+			(at 182.88 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8996,7 +8996,7 @@
 			)
 		)
 		(property "CODE_JEDEC" ""
-			(at 166.37 91.44 0)
+			(at 182.88 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9007,7 +9007,7 @@
 			)
 		)
 		(property "COMPTYPE" ""
-			(at 166.37 91.44 0)
+			(at 182.88 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9018,7 +9018,7 @@
 			)
 		)
 		(property "HIGH-RELIABILITY" ""
-			(at 166.37 91.44 0)
+			(at 182.88 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9029,7 +9029,7 @@
 			)
 		)
 		(property "PACKAGETOPMARKING" ""
-			(at 166.37 91.44 0)
+			(at 182.88 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9040,7 +9040,7 @@
 			)
 		)
 		(property "PINCOUNT" ""
-			(at 166.37 91.44 0)
+			(at 182.88 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9051,7 +9051,7 @@
 			)
 		)
 		(property "POWERWISE" ""
-			(at 166.37 91.44 0)
+			(at 182.88 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9062,7 +9062,7 @@
 			)
 		)
 		(property "RESISTANCE TOLERANCE" ""
-			(at 166.37 91.44 0)
+			(at 182.88 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9086,7 +9086,7 @@
 	)
 	(symbol
 		(lib_id "Altium Content Vault:root_1_RES-2_Altium Content Vault")
-		(at 12.7 134.62 0)
+		(at 22.86 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9096,7 +9096,7 @@
 		(dnp no)
 		(uuid "572e54fe-469a-4dec-a5b7-4eca0ba6ef62")
 		(property "Reference" "RLED3"
-			(at 13.462 131.826 0)
+			(at 23.622 131.826 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9107,7 +9107,7 @@
 			)
 		)
 		(property "Value" "150"
-			(at 13.462 134.366 0)
+			(at 23.622 134.366 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9118,7 +9118,7 @@
 			)
 		)
 		(property "Footprint" "Vault:RESC1608X55X25ML10T15"
-			(at 12.7 134.62 0)
+			(at 22.86 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9129,7 +9129,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 12.7 134.62 0)
+			(at 22.86 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9140,7 +9140,7 @@
 			)
 		)
 		(property "Description" "Chip Resistor, 150 Ohm, +/- 1%, 0.1 W, -55 to 155 degC, 0603 (1608 Metric), RoHS, Tape and Reel\r\nRC0603FR-07150RL"
-			(at 12.7 134.62 0)
+			(at 22.86 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9151,7 +9151,7 @@
 			)
 		)
 		(property "VIEWING ANGLE" "20 degrees"
-			(at 11.938 126.492 0)
+			(at 22.098 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9163,7 +9163,7 @@
 			)
 		)
 		(property "PACKAGEREFERENCE" "0603"
-			(at 11.938 126.492 0)
+			(at 22.098 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9175,7 +9175,7 @@
 			)
 		)
 		(property "LUMINOUS INTENSITY" "200 mcd"
-			(at 11.938 126.492 0)
+			(at 22.098 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9187,7 +9187,7 @@
 			)
 		)
 		(property "CAS~{E}PACKAGE" "Radial"
-			(at 11.938 126.492 0)
+			(at 22.098 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9199,7 +9199,7 @@
 			)
 		)
 		(property "PACKAGEDESCRIPTION" "2-Pin Surface Mount Device, Body 1.6 x 0.8 mm"
-			(at 11.938 126.492 0)
+			(at 22.098 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9211,7 +9211,7 @@
 			)
 		)
 		(property "PACKAGE QUANTITY" "1000"
-			(at 11.938 126.492 0)
+			(at 22.098 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9223,7 +9223,7 @@
 			)
 		)
 		(property "LENS STYLE" "Clear"
-			(at 11.938 126.492 0)
+			(at 22.098 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9235,7 +9235,7 @@
 			)
 		)
 		(property "PACKAGING" "Bulk"
-			(at 11.938 126.492 0)
+			(at 22.098 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9247,7 +9247,7 @@
 			)
 		)
 		(property "NOMINAL VF" "2.2 V"
-			(at 11.938 126.492 0)
+			(at 22.098 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9259,7 +9259,7 @@
 			)
 		)
 		(property "DATASHEETVERSION" "Rev. 4, 02/2016"
-			(at 11.938 126.492 0)
+			(at 22.098 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9271,7 +9271,7 @@
 			)
 		)
 		(property "COMPONENTLINK2URL" "http://www.yageo.com/documents/recent/PYu-RC_Group_51_RoHS_L_04.pdf"
-			(at 11.938 126.492 0)
+			(at 22.098 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9283,7 +9283,7 @@
 			)
 		)
 		(property "COMPONENTLINK1DESCRIPTION" "Manufacturer URL"
-			(at 11.938 126.492 0)
+			(at 22.098 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9295,7 +9295,7 @@
 			)
 		)
 		(property "HEIGHT" "8.6 mm"
-			(at 11.938 126.492 0)
+			(at 22.098 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9307,7 +9307,7 @@
 			)
 		)
 		(property "ILLUMINATION COLOUR" "Green"
-			(at 11.938 126.492 0)
+			(at 22.098 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9319,7 +9319,7 @@
 			)
 		)
 		(property "COMPONENTLINK2DESCRIPTION" "Datasheet"
-			(at 11.938 126.492 0)
+			(at 22.098 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9331,7 +9331,7 @@
 			)
 		)
 		(property "MOUNT" "Through Hole"
-			(at 11.938 126.492 0)
+			(at 22.098 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9343,7 +9343,7 @@
 			)
 		)
 		(property "COLOUR" "Green"
-			(at 11.938 126.492 0)
+			(at 22.098 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9355,7 +9355,7 @@
 			)
 		)
 		(property "ROHSCOMPLIANT" "true"
-			(at 11.938 126.492 0)
+			(at 22.098 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9367,7 +9367,7 @@
 			)
 		)
 		(property "COMPONENTLINK1URL" "http://www.yageo.com/"
-			(at 11.938 126.492 0)
+			(at 22.098 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9379,7 +9379,7 @@
 			)
 		)
 		(property "FORWARD VOLTAGE" "2.2 V"
-			(at 11.938 126.492 0)
+			(at 22.098 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9391,7 +9391,7 @@
 			)
 		)
 		(property "CODE_IPC" ""
-			(at 12.7 134.62 0)
+			(at 22.86 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9402,7 +9402,7 @@
 			)
 		)
 		(property "CODE_JEDEC" ""
-			(at 12.7 134.62 0)
+			(at 22.86 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9413,7 +9413,7 @@
 			)
 		)
 		(property "COMPTYPE" ""
-			(at 12.7 134.62 0)
+			(at 22.86 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9424,7 +9424,7 @@
 			)
 		)
 		(property "HIGH-RELIABILITY" ""
-			(at 12.7 134.62 0)
+			(at 22.86 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9435,7 +9435,7 @@
 			)
 		)
 		(property "PACKAGETOPMARKING" ""
-			(at 12.7 134.62 0)
+			(at 22.86 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9446,7 +9446,7 @@
 			)
 		)
 		(property "PINCOUNT" ""
-			(at 12.7 134.62 0)
+			(at 22.86 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9457,7 +9457,7 @@
 			)
 		)
 		(property "POWERWISE" ""
-			(at 12.7 134.62 0)
+			(at 22.86 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9468,7 +9468,7 @@
 			)
 		)
 		(property "RESISTANCE TOLERANCE" ""
-			(at 12.7 134.62 0)
+			(at 22.86 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9569,7 +9569,7 @@
 	)
 	(symbol
 		(lib_id "Altium Content Vault:root_3_8706943c75ba83719d021d2fdc84c58_Altium Content Vault")
-		(at 81.28 139.7 0)
+		(at 91.44 139.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9579,7 +9579,7 @@
 		(dnp no)
 		(uuid "5c5a258a-85c1-41d9-8ed3-d083a1afc19b")
 		(property "Reference" "LED2"
-			(at 87.122 146.304 0)
+			(at 97.282 146.304 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9590,7 +9590,7 @@
 			)
 		)
 		(property "Value" "HSMS-C150"
-			(at 87.122 148.844 0)
+			(at 97.282 148.844 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9601,7 +9601,7 @@
 			)
 		)
 		(property "Footprint" "Vault:FP-HSMS-C150-MFG"
-			(at 81.28 139.7 0)
+			(at 91.44 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9612,7 +9612,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 139.7 0)
+			(at 91.44 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9623,7 +9623,7 @@
 			)
 		)
 		(property "Description" "LED RED DIFFUSED CHIP SMD"
-			(at 81.28 139.7 0)
+			(at 91.44 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9634,7 +9634,7 @@
 			)
 		)
 		(property "NUMBER OF PINS" "2"
-			(at 78.486 139.192 0)
+			(at 88.646 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9646,7 +9646,7 @@
 			)
 		)
 		(property "COLOR" "Red"
-			(at 78.486 139.192 0)
+			(at 88.646 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9658,7 +9658,7 @@
 			)
 		)
 		(property "LEAD FREE" "Lead Free"
-			(at 78.486 139.192 0)
+			(at 88.646 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9670,7 +9670,7 @@
 			)
 		)
 		(property "LUMINOUS INTENSITY" "10mcd"
-			(at 78.486 139.192 0)
+			(at 88.646 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9682,7 +9682,7 @@
 			)
 		)
 		(property "POWER DISSIPATION" "65mW"
-			(at 78.486 139.192 0)
+			(at 88.646 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9694,7 +9694,7 @@
 			)
 		)
 		(property "VIEWING ANGLE" "170°"
-			(at 78.486 139.192 0)
+			(at 88.646 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9706,7 +9706,7 @@
 			)
 		)
 		(property "WIDTH" "1.6mm"
-			(at 78.486 139.192 0)
+			(at 88.646 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9718,7 +9718,7 @@
 			)
 		)
 		(property "LENGTH" "3.2mm"
-			(at 78.486 139.192 0)
+			(at 88.646 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9730,7 +9730,7 @@
 			)
 		)
 		(property "REACH SVHC" "No SVHC"
-			(at 78.486 139.192 0)
+			(at 88.646 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9742,7 +9742,7 @@
 			)
 		)
 		(property "HEIGHT" "1.1mm"
-			(at 78.486 139.192 0)
+			(at 88.646 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9754,7 +9754,7 @@
 			)
 		)
 		(property "DEPTH" "1.6mm"
-			(at 78.486 139.192 0)
+			(at 88.646 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9766,7 +9766,7 @@
 			)
 		)
 		(property "POWER RATING" "65mW"
-			(at 78.486 139.192 0)
+			(at 88.646 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9778,7 +9778,7 @@
 			)
 		)
 		(property "NUMBER OF ELEMENTS" "1"
-			(at 78.486 139.192 0)
+			(at 88.646 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9790,7 +9790,7 @@
 			)
 		)
 		(property "FORWARD CURRENT" "20mA"
-			(at 78.486 139.192 0)
+			(at 88.646 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9802,7 +9802,7 @@
 			)
 		)
 		(property "LENS COLOR" "White"
-			(at 78.486 139.192 0)
+			(at 88.646 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9814,7 +9814,7 @@
 			)
 		)
 		(property "LENS STYLE" "Rectangular"
-			(at 78.486 139.192 0)
+			(at 88.646 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9826,7 +9826,7 @@
 			)
 		)
 		(property "WAVELENGTH" "626nm"
-			(at 78.486 139.192 0)
+			(at 88.646 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9838,7 +9838,7 @@
 			)
 		)
 		(property "PACKAGE QUANTITY" "1"
-			(at 78.486 139.192 0)
+			(at 88.646 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9850,7 +9850,7 @@
 			)
 		)
 		(property "ILLUMINATION COLOR" "Red"
-			(at 78.486 139.192 0)
+			(at 88.646 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9862,7 +9862,7 @@
 			)
 		)
 		(property "RADIATION HARDENING" "No"
-			(at 78.486 139.192 0)
+			(at 88.646 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9874,7 +9874,7 @@
 			)
 		)
 		(property "FORWARD VOLTAGE" "2.1V"
-			(at 78.486 139.192 0)
+			(at 88.646 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9886,7 +9886,7 @@
 			)
 		)
 		(property "CASE CODE (IMPERIAL)" "1206"
-			(at 78.486 139.192 0)
+			(at 88.646 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9898,7 +9898,7 @@
 			)
 		)
 		(property "MAX OPERATING TEMPERATURE" "85°C"
-			(at 78.486 139.192 0)
+			(at 88.646 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9910,7 +9910,7 @@
 			)
 		)
 		(property "TEST CURRENT" "20mA"
-			(at 78.486 139.192 0)
+			(at 88.646 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9922,7 +9922,7 @@
 			)
 		)
 		(property "CASE/PACKAGE" "1206"
-			(at 78.486 139.192 0)
+			(at 88.646 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9934,7 +9934,7 @@
 			)
 		)
 		(property "LENS TRANSPARENCY" "Diffused"
-			(at 78.486 139.192 0)
+			(at 88.646 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9946,7 +9946,7 @@
 			)
 		)
 		(property "NUMBER OF LEDS" "1"
-			(at 78.486 139.192 0)
+			(at 88.646 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9958,7 +9958,7 @@
 			)
 		)
 		(property "REVERSE VOLTAGE" "5V"
-			(at 78.486 139.192 0)
+			(at 88.646 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9970,7 +9970,7 @@
 			)
 		)
 		(property "PACKAGING" "Tape and Reel"
-			(at 78.486 139.192 0)
+			(at 88.646 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9982,7 +9982,7 @@
 			)
 		)
 		(property "MOUNT" "Surface Mount"
-			(at 78.486 139.192 0)
+			(at 88.646 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9994,7 +9994,7 @@
 			)
 		)
 		(property "MIN OPERATING TEMPERATURE" "-40°C"
-			(at 78.486 139.192 0)
+			(at 88.646 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10006,7 +10006,7 @@
 			)
 		)
 		(property "CASE CODE (METRIC)" "3216"
-			(at 78.486 139.192 0)
+			(at 88.646 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10018,7 +10018,7 @@
 			)
 		)
 		(property "DOMINANT WAVELENGTH" "626nm"
-			(at 78.486 139.192 0)
+			(at 88.646 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10030,7 +10030,7 @@
 			)
 		)
 		(property "CODE_IPC" ""
-			(at 81.28 139.7 0)
+			(at 91.44 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10041,7 +10041,7 @@
 			)
 		)
 		(property "CODE_JEDEC" ""
-			(at 81.28 139.7 0)
+			(at 91.44 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10052,7 +10052,7 @@
 			)
 		)
 		(property "COMPTYPE" ""
-			(at 81.28 139.7 0)
+			(at 91.44 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10063,7 +10063,7 @@
 			)
 		)
 		(property "HIGH-RELIABILITY" ""
-			(at 81.28 139.7 0)
+			(at 91.44 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10074,7 +10074,7 @@
 			)
 		)
 		(property "PACKAGETOPMARKING" ""
-			(at 81.28 139.7 0)
+			(at 91.44 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10085,7 +10085,7 @@
 			)
 		)
 		(property "PINCOUNT" ""
-			(at 81.28 139.7 0)
+			(at 91.44 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10096,7 +10096,7 @@
 			)
 		)
 		(property "POWERWISE" ""
-			(at 81.28 139.7 0)
+			(at 91.44 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10107,7 +10107,7 @@
 			)
 		)
 		(property "RESISTANCE TOLERANCE" ""
-			(at 81.28 139.7 0)
+			(at 91.44 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10134,7 +10134,7 @@
 	)
 	(symbol
 		(lib_id "LEARNSAT_POBOY_v3.2.0-altium-import:GND_POWER_GROUND")
-		(at 73.66 105.41 0)
+		(at 86.36 99.06 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10144,7 +10144,7 @@
 		(dnp no)
 		(uuid "609e415d-058c-46fd-8f87-0cda2efe731c")
 		(property "Reference" "#PWR0116"
-			(at 73.66 105.41 0)
+			(at 86.36 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10155,7 +10155,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 73.66 111.76 0)
+			(at 86.36 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10165,7 +10165,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 73.66 105.41 0)
+			(at 86.36 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10175,7 +10175,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 73.66 105.41 0)
+			(at 86.36 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10185,7 +10185,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 73.66 105.41 0)
+			(at 86.36 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10282,7 +10282,7 @@
 	)
 	(symbol
 		(lib_id "LEARNSAT_POBOY_v3.2.0-altium-import:GND_POWER_GROUND")
-		(at 139.7 80.01 0)
+		(at 152.4 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10292,7 +10292,7 @@
 		(dnp no)
 		(uuid "663657a9-838a-497f-9414-d75c2cc8296f")
 		(property "Reference" "#PWR0126"
-			(at 139.7 80.01 0)
+			(at 152.4 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10303,7 +10303,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 139.7 86.36 0)
+			(at 152.4 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10313,7 +10313,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 139.7 80.01 0)
+			(at 152.4 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10323,7 +10323,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 80.01 0)
+			(at 152.4 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10333,7 +10333,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 139.7 80.01 0)
+			(at 152.4 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10356,7 +10356,7 @@
 	)
 	(symbol
 		(lib_id "LEARNSAT_POBOY_v3.2.0-altium-import:GND_POWER_GROUND")
-		(at 12.7 157.48 0)
+		(at 22.86 157.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10366,7 +10366,7 @@
 		(dnp no)
 		(uuid "749772e2-33a9-4d6e-ae1e-8b0adbcc7ae4")
 		(property "Reference" "#PWR0111"
-			(at 12.7 157.48 0)
+			(at 22.86 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10377,7 +10377,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 12.7 163.83 0)
+			(at 22.86 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10387,7 +10387,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 12.7 157.48 0)
+			(at 22.86 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10397,7 +10397,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 12.7 157.48 0)
+			(at 22.86 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10407,7 +10407,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 12.7 157.48 0)
+			(at 22.86 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10430,7 +10430,7 @@
 	)
 	(symbol
 		(lib_id "University of Georgia:root_0_CMP-001-0001-4_University of Georgia")
-		(at 166.37 68.58 0)
+		(at 182.88 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10440,7 +10440,7 @@
 		(dnp no)
 		(uuid "784c2cd8-1170-4798-a5e2-d4c39703166b")
 		(property "Reference" "511"
-			(at 168.91 67.31 0)
+			(at 185.42 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10451,7 +10451,7 @@
 			)
 		)
 		(property "Value" "TPAD6R"
-			(at 168.656 72.263 0)
+			(at 185.166 69.723 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10462,7 +10462,7 @@
 			)
 		)
 		(property "Footprint" "Vault:TP06R"
-			(at 166.37 68.58 0)
+			(at 182.88 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10473,7 +10473,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 166.37 68.58 0)
+			(at 182.88 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10484,7 +10484,7 @@
 			)
 		)
 		(property "Description" "0.6mm round"
-			(at 166.37 68.58 0)
+			(at 182.88 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10495,7 +10495,7 @@
 			)
 		)
 		(property "PINS" "1"
-			(at 165.862 66.04 0)
+			(at 182.372 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10507,7 +10507,7 @@
 			)
 		)
 		(property "MIN OPERATING TEMPERATURE" ""
-			(at 165.862 66.04 0)
+			(at 182.372 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10519,7 +10519,7 @@
 			)
 		)
 		(property "MOUNTING TECHNOLOGY" ""
-			(at 165.862 66.04 0)
+			(at 182.372 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10531,7 +10531,7 @@
 			)
 		)
 		(property "MAX OPERATING TEMPERATURE" ""
-			(at 165.862 66.04 0)
+			(at 182.372 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10543,7 +10543,7 @@
 			)
 		)
 		(property "CASE/PACKAGE" ""
-			(at 165.862 66.04 0)
+			(at 182.372 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10555,7 +10555,7 @@
 			)
 		)
 		(property "ROHS COMPLIANT" ""
-			(at 165.862 66.04 0)
+			(at 182.372 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10567,7 +10567,7 @@
 			)
 		)
 		(property "CODE_IPC" ""
-			(at 166.37 68.58 0)
+			(at 182.88 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10578,7 +10578,7 @@
 			)
 		)
 		(property "CODE_JEDEC" ""
-			(at 166.37 68.58 0)
+			(at 182.88 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10589,7 +10589,7 @@
 			)
 		)
 		(property "COMPTYPE" ""
-			(at 166.37 68.58 0)
+			(at 182.88 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10600,7 +10600,7 @@
 			)
 		)
 		(property "HIGH-RELIABILITY" ""
-			(at 166.37 68.58 0)
+			(at 182.88 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10611,7 +10611,7 @@
 			)
 		)
 		(property "PACKAGETOPMARKING" ""
-			(at 166.37 68.58 0)
+			(at 182.88 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10622,7 +10622,7 @@
 			)
 		)
 		(property "PINCOUNT" ""
-			(at 166.37 68.58 0)
+			(at 182.88 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10633,7 +10633,7 @@
 			)
 		)
 		(property "POWERWISE" ""
-			(at 166.37 68.58 0)
+			(at 182.88 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10644,7 +10644,7 @@
 			)
 		)
 		(property "RESISTANCE TOLERANCE" ""
-			(at 166.37 68.58 0)
+			(at 182.88 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10668,7 +10668,7 @@
 	)
 	(symbol
 		(lib_id "Altium Content Vault:root_3_8706943c75ba83719d021d2fdc84c58_Altium Content Vault")
-		(at 59.69 139.7 0)
+		(at 69.85 139.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10678,7 +10678,7 @@
 		(dnp no)
 		(uuid "7c1b4be5-2a15-4309-9de3-3cdb03bf14a2")
 		(property "Reference" "LED5"
-			(at 65.532 146.304 0)
+			(at 75.692 146.304 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10689,7 +10689,7 @@
 			)
 		)
 		(property "Value" "HSMS-C150"
-			(at 65.532 148.844 0)
+			(at 75.692 148.844 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10700,7 +10700,7 @@
 			)
 		)
 		(property "Footprint" "Vault:FP-HSMS-C150-MFG"
-			(at 59.69 139.7 0)
+			(at 69.85 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10711,7 +10711,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 139.7 0)
+			(at 69.85 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10722,7 +10722,7 @@
 			)
 		)
 		(property "Description" "LED RED DIFFUSED CHIP SMD"
-			(at 59.69 139.7 0)
+			(at 69.85 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10733,7 +10733,7 @@
 			)
 		)
 		(property "NUMBER OF PINS" "2"
-			(at 56.896 139.192 0)
+			(at 67.056 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10745,7 +10745,7 @@
 			)
 		)
 		(property "COLOR" "Red"
-			(at 56.896 139.192 0)
+			(at 67.056 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10757,7 +10757,7 @@
 			)
 		)
 		(property "LEAD FREE" "Lead Free"
-			(at 56.896 139.192 0)
+			(at 67.056 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10769,7 +10769,7 @@
 			)
 		)
 		(property "LUMINOUS INTENSITY" "10mcd"
-			(at 56.896 139.192 0)
+			(at 67.056 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10781,7 +10781,7 @@
 			)
 		)
 		(property "POWER DISSIPATION" "65mW"
-			(at 56.896 139.192 0)
+			(at 67.056 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10793,7 +10793,7 @@
 			)
 		)
 		(property "VIEWING ANGLE" "170°"
-			(at 56.896 139.192 0)
+			(at 67.056 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10805,7 +10805,7 @@
 			)
 		)
 		(property "WIDTH" "1.6mm"
-			(at 56.896 139.192 0)
+			(at 67.056 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10817,7 +10817,7 @@
 			)
 		)
 		(property "LENGTH" "3.2mm"
-			(at 56.896 139.192 0)
+			(at 67.056 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10829,7 +10829,7 @@
 			)
 		)
 		(property "REACH SVHC" "No SVHC"
-			(at 56.896 139.192 0)
+			(at 67.056 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10841,7 +10841,7 @@
 			)
 		)
 		(property "HEIGHT" "1.1mm"
-			(at 56.896 139.192 0)
+			(at 67.056 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10853,7 +10853,7 @@
 			)
 		)
 		(property "DEPTH" "1.6mm"
-			(at 56.896 139.192 0)
+			(at 67.056 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10865,7 +10865,7 @@
 			)
 		)
 		(property "POWER RATING" "65mW"
-			(at 56.896 139.192 0)
+			(at 67.056 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10877,7 +10877,7 @@
 			)
 		)
 		(property "NUMBER OF ELEMENTS" "1"
-			(at 56.896 139.192 0)
+			(at 67.056 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10889,7 +10889,7 @@
 			)
 		)
 		(property "FORWARD CURRENT" "20mA"
-			(at 56.896 139.192 0)
+			(at 67.056 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10901,7 +10901,7 @@
 			)
 		)
 		(property "LENS COLOR" "White"
-			(at 56.896 139.192 0)
+			(at 67.056 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10913,7 +10913,7 @@
 			)
 		)
 		(property "LENS STYLE" "Rectangular"
-			(at 56.896 139.192 0)
+			(at 67.056 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10925,7 +10925,7 @@
 			)
 		)
 		(property "WAVELENGTH" "626nm"
-			(at 56.896 139.192 0)
+			(at 67.056 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10937,7 +10937,7 @@
 			)
 		)
 		(property "PACKAGE QUANTITY" "1"
-			(at 56.896 139.192 0)
+			(at 67.056 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10949,7 +10949,7 @@
 			)
 		)
 		(property "ILLUMINATION COLOR" "Red"
-			(at 56.896 139.192 0)
+			(at 67.056 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10961,7 +10961,7 @@
 			)
 		)
 		(property "RADIATION HARDENING" "No"
-			(at 56.896 139.192 0)
+			(at 67.056 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10973,7 +10973,7 @@
 			)
 		)
 		(property "FORWARD VOLTAGE" "2.1V"
-			(at 56.896 139.192 0)
+			(at 67.056 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10985,7 +10985,7 @@
 			)
 		)
 		(property "CASE CODE (IMPERIAL)" "1206"
-			(at 56.896 139.192 0)
+			(at 67.056 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10997,7 +10997,7 @@
 			)
 		)
 		(property "MAX OPERATING TEMPERATURE" "85°C"
-			(at 56.896 139.192 0)
+			(at 67.056 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11009,7 +11009,7 @@
 			)
 		)
 		(property "TEST CURRENT" "20mA"
-			(at 56.896 139.192 0)
+			(at 67.056 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11021,7 +11021,7 @@
 			)
 		)
 		(property "CASE/PACKAGE" "1206"
-			(at 56.896 139.192 0)
+			(at 67.056 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11033,7 +11033,7 @@
 			)
 		)
 		(property "LENS TRANSPARENCY" "Diffused"
-			(at 56.896 139.192 0)
+			(at 67.056 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11045,7 +11045,7 @@
 			)
 		)
 		(property "NUMBER OF LEDS" "1"
-			(at 56.896 139.192 0)
+			(at 67.056 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11057,7 +11057,7 @@
 			)
 		)
 		(property "REVERSE VOLTAGE" "5V"
-			(at 56.896 139.192 0)
+			(at 67.056 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11069,7 +11069,7 @@
 			)
 		)
 		(property "PACKAGING" "Tape and Reel"
-			(at 56.896 139.192 0)
+			(at 67.056 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11081,7 +11081,7 @@
 			)
 		)
 		(property "MOUNT" "Surface Mount"
-			(at 56.896 139.192 0)
+			(at 67.056 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11093,7 +11093,7 @@
 			)
 		)
 		(property "MIN OPERATING TEMPERATURE" "-40°C"
-			(at 56.896 139.192 0)
+			(at 67.056 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11105,7 +11105,7 @@
 			)
 		)
 		(property "CASE CODE (METRIC)" "3216"
-			(at 56.896 139.192 0)
+			(at 67.056 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11117,7 +11117,7 @@
 			)
 		)
 		(property "DOMINANT WAVELENGTH" "626nm"
-			(at 56.896 139.192 0)
+			(at 67.056 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11129,7 +11129,7 @@
 			)
 		)
 		(property "CODE_IPC" ""
-			(at 59.69 139.7 0)
+			(at 69.85 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11140,7 +11140,7 @@
 			)
 		)
 		(property "CODE_JEDEC" ""
-			(at 59.69 139.7 0)
+			(at 69.85 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11151,7 +11151,7 @@
 			)
 		)
 		(property "COMPTYPE" ""
-			(at 59.69 139.7 0)
+			(at 69.85 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11162,7 +11162,7 @@
 			)
 		)
 		(property "HIGH-RELIABILITY" ""
-			(at 59.69 139.7 0)
+			(at 69.85 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11173,7 +11173,7 @@
 			)
 		)
 		(property "PACKAGETOPMARKING" ""
-			(at 59.69 139.7 0)
+			(at 69.85 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11184,7 +11184,7 @@
 			)
 		)
 		(property "PINCOUNT" ""
-			(at 59.69 139.7 0)
+			(at 69.85 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11195,7 +11195,7 @@
 			)
 		)
 		(property "POWERWISE" ""
-			(at 59.69 139.7 0)
+			(at 69.85 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11206,7 +11206,7 @@
 			)
 		)
 		(property "RESISTANCE TOLERANCE" ""
-			(at 59.69 139.7 0)
+			(at 69.85 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11307,7 +11307,7 @@
 	)
 	(symbol
 		(lib_id "University of Georgia:root_0_CMP-001-0001-4_University of Georgia")
-		(at 191.77 83.82 0)
+		(at 208.28 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11317,7 +11317,7 @@
 		(dnp no)
 		(uuid "7e7817d2-d499-4b7b-9762-fe2bb57d501a")
 		(property "Reference" "211"
-			(at 194.056 82.677 0)
+			(at 210.566 80.137 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11328,7 +11328,7 @@
 			)
 		)
 		(property "Value" "TPAD6R"
-			(at 194.056 87.503 0)
+			(at 210.566 84.963 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11339,7 +11339,7 @@
 			)
 		)
 		(property "Footprint" "Vault:TP06R"
-			(at 191.77 83.82 0)
+			(at 208.28 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11350,7 +11350,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 191.77 83.82 0)
+			(at 208.28 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11361,7 +11361,7 @@
 			)
 		)
 		(property "Description" "0.6mm round"
-			(at 191.77 83.82 0)
+			(at 208.28 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11372,7 +11372,7 @@
 			)
 		)
 		(property "PINS" "1"
-			(at 191.262 81.28 0)
+			(at 207.772 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11384,7 +11384,7 @@
 			)
 		)
 		(property "MIN OPERATING TEMPERATURE" ""
-			(at 191.262 81.28 0)
+			(at 207.772 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11396,7 +11396,7 @@
 			)
 		)
 		(property "MOUNTING TECHNOLOGY" ""
-			(at 191.262 81.28 0)
+			(at 207.772 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11408,7 +11408,7 @@
 			)
 		)
 		(property "MAX OPERATING TEMPERATURE" ""
-			(at 191.262 81.28 0)
+			(at 207.772 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11420,7 +11420,7 @@
 			)
 		)
 		(property "CASE/PACKAGE" ""
-			(at 191.262 81.28 0)
+			(at 207.772 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11432,7 +11432,7 @@
 			)
 		)
 		(property "ROHS COMPLIANT" ""
-			(at 191.262 81.28 0)
+			(at 207.772 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11444,7 +11444,7 @@
 			)
 		)
 		(property "CODE_IPC" ""
-			(at 191.77 83.82 0)
+			(at 208.28 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11455,7 +11455,7 @@
 			)
 		)
 		(property "CODE_JEDEC" ""
-			(at 191.77 83.82 0)
+			(at 208.28 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11466,7 +11466,7 @@
 			)
 		)
 		(property "COMPTYPE" ""
-			(at 191.77 83.82 0)
+			(at 208.28 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11477,7 +11477,7 @@
 			)
 		)
 		(property "HIGH-RELIABILITY" ""
-			(at 191.77 83.82 0)
+			(at 208.28 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11488,7 +11488,7 @@
 			)
 		)
 		(property "PACKAGETOPMARKING" ""
-			(at 191.77 83.82 0)
+			(at 208.28 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11499,7 +11499,7 @@
 			)
 		)
 		(property "PINCOUNT" ""
-			(at 191.77 83.82 0)
+			(at 208.28 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11510,7 +11510,7 @@
 			)
 		)
 		(property "POWERWISE" ""
-			(at 191.77 83.82 0)
+			(at 208.28 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11521,7 +11521,7 @@
 			)
 		)
 		(property "RESISTANCE TOLERANCE" ""
-			(at 191.77 83.82 0)
+			(at 208.28 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11545,7 +11545,7 @@
 	)
 	(symbol
 		(lib_id "University of Georgia:root_0_CMP-001-0001-4_University of Georgia")
-		(at 219.71 68.58 0)
+		(at 236.22 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11555,7 +11555,7 @@
 		(dnp no)
 		(uuid "80e954a5-5e6f-40fa-9056-54c935dd712d")
 		(property "Reference" "VBATTP1"
-			(at 221.996 67.437 0)
+			(at 238.506 64.897 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11566,7 +11566,7 @@
 			)
 		)
 		(property "Value" "TPAD6R"
-			(at 221.996 72.263 0)
+			(at 238.506 69.723 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11577,7 +11577,7 @@
 			)
 		)
 		(property "Footprint" "Vault:TP06R"
-			(at 219.71 68.58 0)
+			(at 236.22 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11588,7 +11588,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 219.71 68.58 0)
+			(at 236.22 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11599,7 +11599,7 @@
 			)
 		)
 		(property "Description" "0.6mm round"
-			(at 219.71 68.58 0)
+			(at 236.22 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11610,7 +11610,7 @@
 			)
 		)
 		(property "PINS" "1"
-			(at 219.202 66.04 0)
+			(at 235.712 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11622,7 +11622,7 @@
 			)
 		)
 		(property "MIN OPERATING TEMPERATURE" ""
-			(at 219.202 66.04 0)
+			(at 235.712 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11634,7 +11634,7 @@
 			)
 		)
 		(property "MOUNTING TECHNOLOGY" ""
-			(at 219.202 66.04 0)
+			(at 235.712 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11646,7 +11646,7 @@
 			)
 		)
 		(property "MAX OPERATING TEMPERATURE" ""
-			(at 219.202 66.04 0)
+			(at 235.712 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11658,7 +11658,7 @@
 			)
 		)
 		(property "CASE/PACKAGE" ""
-			(at 219.202 66.04 0)
+			(at 235.712 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11670,7 +11670,7 @@
 			)
 		)
 		(property "ROHS COMPLIANT" ""
-			(at 219.202 66.04 0)
+			(at 235.712 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11682,7 +11682,7 @@
 			)
 		)
 		(property "CODE_IPC" ""
-			(at 219.71 68.58 0)
+			(at 236.22 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11693,7 +11693,7 @@
 			)
 		)
 		(property "CODE_JEDEC" ""
-			(at 219.71 68.58 0)
+			(at 236.22 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11704,7 +11704,7 @@
 			)
 		)
 		(property "COMPTYPE" ""
-			(at 219.71 68.58 0)
+			(at 236.22 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11715,7 +11715,7 @@
 			)
 		)
 		(property "HIGH-RELIABILITY" ""
-			(at 219.71 68.58 0)
+			(at 236.22 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11726,7 +11726,7 @@
 			)
 		)
 		(property "PACKAGETOPMARKING" ""
-			(at 219.71 68.58 0)
+			(at 236.22 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11737,7 +11737,7 @@
 			)
 		)
 		(property "PINCOUNT" ""
-			(at 219.71 68.58 0)
+			(at 236.22 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11748,7 +11748,7 @@
 			)
 		)
 		(property "POWERWISE" ""
-			(at 219.71 68.58 0)
+			(at 236.22 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11759,7 +11759,7 @@
 			)
 		)
 		(property "RESISTANCE TOLERANCE" ""
-			(at 219.71 68.58 0)
+			(at 236.22 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11783,7 +11783,7 @@
 	)
 	(symbol
 		(lib_id "University of Georgia:root_0_CMP-001-0001-4_University of Georgia")
-		(at 219.71 83.82 0)
+		(at 236.22 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11793,7 +11793,7 @@
 		(dnp no)
 		(uuid "841e83a0-00e7-4207-8791-1d5688f5a948")
 		(property "Reference" "VBATT1"
-			(at 221.996 82.677 0)
+			(at 238.506 80.137 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11804,7 +11804,7 @@
 			)
 		)
 		(property "Value" "TPAD6R"
-			(at 221.996 87.503 0)
+			(at 238.506 84.963 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11815,7 +11815,7 @@
 			)
 		)
 		(property "Footprint" "Vault:TP06R"
-			(at 219.71 83.82 0)
+			(at 236.22 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11826,7 +11826,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 219.71 83.82 0)
+			(at 236.22 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11837,7 +11837,7 @@
 			)
 		)
 		(property "Description" "0.6mm round"
-			(at 219.71 83.82 0)
+			(at 236.22 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11848,7 +11848,7 @@
 			)
 		)
 		(property "PINS" "1"
-			(at 219.202 81.28 0)
+			(at 235.712 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11860,7 +11860,7 @@
 			)
 		)
 		(property "MIN OPERATING TEMPERATURE" ""
-			(at 219.202 81.28 0)
+			(at 235.712 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11872,7 +11872,7 @@
 			)
 		)
 		(property "MOUNTING TECHNOLOGY" ""
-			(at 219.202 81.28 0)
+			(at 235.712 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11884,7 +11884,7 @@
 			)
 		)
 		(property "MAX OPERATING TEMPERATURE" ""
-			(at 219.202 81.28 0)
+			(at 235.712 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11896,7 +11896,7 @@
 			)
 		)
 		(property "CASE/PACKAGE" ""
-			(at 219.202 81.28 0)
+			(at 235.712 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11908,7 +11908,7 @@
 			)
 		)
 		(property "ROHS COMPLIANT" ""
-			(at 219.202 81.28 0)
+			(at 235.712 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11920,7 +11920,7 @@
 			)
 		)
 		(property "CODE_IPC" ""
-			(at 219.71 83.82 0)
+			(at 236.22 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11931,7 +11931,7 @@
 			)
 		)
 		(property "CODE_JEDEC" ""
-			(at 219.71 83.82 0)
+			(at 236.22 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11942,7 +11942,7 @@
 			)
 		)
 		(property "COMPTYPE" ""
-			(at 219.71 83.82 0)
+			(at 236.22 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11953,7 +11953,7 @@
 			)
 		)
 		(property "HIGH-RELIABILITY" ""
-			(at 219.71 83.82 0)
+			(at 236.22 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11964,7 +11964,7 @@
 			)
 		)
 		(property "PACKAGETOPMARKING" ""
-			(at 219.71 83.82 0)
+			(at 236.22 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11975,7 +11975,7 @@
 			)
 		)
 		(property "PINCOUNT" ""
-			(at 219.71 83.82 0)
+			(at 236.22 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11986,7 +11986,7 @@
 			)
 		)
 		(property "POWERWISE" ""
-			(at 219.71 83.82 0)
+			(at 236.22 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11997,7 +11997,7 @@
 			)
 		)
 		(property "RESISTANCE TOLERANCE" ""
-			(at 219.71 83.82 0)
+			(at 236.22 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12021,7 +12021,7 @@
 	)
 	(symbol
 		(lib_id "LEARNSAT_POBOY_v3.2.0-altium-import:GND_POWER_GROUND")
-		(at 134.62 82.55 0)
+		(at 147.32 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12031,7 +12031,7 @@
 		(dnp no)
 		(uuid "847b543c-1b5e-4374-bb7d-ab3966ba8474")
 		(property "Reference" "#PWR0124"
-			(at 134.62 82.55 0)
+			(at 147.32 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12042,7 +12042,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 134.62 88.9 0)
+			(at 147.32 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12052,7 +12052,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 134.62 82.55 0)
+			(at 147.32 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12062,7 +12062,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 134.62 82.55 0)
+			(at 147.32 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12072,7 +12072,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 134.62 82.55 0)
+			(at 147.32 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12095,7 +12095,7 @@
 	)
 	(symbol
 		(lib_id "University of Georgia:root_0_CMP-001-0001-4_University of Georgia")
-		(at 166.37 83.82 0)
+		(at 182.88 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12105,7 +12105,7 @@
 		(dnp no)
 		(uuid "8d137c68-cf24-44f6-96ea-63a8280ee8d8")
 		(property "Reference" "111"
-			(at 168.656 82.677 0)
+			(at 185.166 80.137 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12116,7 +12116,7 @@
 			)
 		)
 		(property "Value" "TPAD6R"
-			(at 168.656 87.503 0)
+			(at 185.166 84.963 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12127,7 +12127,7 @@
 			)
 		)
 		(property "Footprint" "Vault:TP06R"
-			(at 166.37 83.82 0)
+			(at 182.88 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12138,7 +12138,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 166.37 83.82 0)
+			(at 182.88 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12149,7 +12149,7 @@
 			)
 		)
 		(property "Description" "0.6mm round"
-			(at 166.37 83.82 0)
+			(at 182.88 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12160,7 +12160,7 @@
 			)
 		)
 		(property "PINS" "1"
-			(at 165.862 81.28 0)
+			(at 182.372 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12172,7 +12172,7 @@
 			)
 		)
 		(property "MIN OPERATING TEMPERATURE" ""
-			(at 165.862 81.28 0)
+			(at 182.372 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12184,7 +12184,7 @@
 			)
 		)
 		(property "MOUNTING TECHNOLOGY" ""
-			(at 165.862 81.28 0)
+			(at 182.372 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12196,7 +12196,7 @@
 			)
 		)
 		(property "MAX OPERATING TEMPERATURE" ""
-			(at 165.862 81.28 0)
+			(at 182.372 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12208,7 +12208,7 @@
 			)
 		)
 		(property "CASE/PACKAGE" ""
-			(at 165.862 81.28 0)
+			(at 182.372 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12220,7 +12220,7 @@
 			)
 		)
 		(property "ROHS COMPLIANT" ""
-			(at 165.862 81.28 0)
+			(at 182.372 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12232,7 +12232,7 @@
 			)
 		)
 		(property "CODE_IPC" ""
-			(at 166.37 83.82 0)
+			(at 182.88 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12243,7 +12243,7 @@
 			)
 		)
 		(property "CODE_JEDEC" ""
-			(at 166.37 83.82 0)
+			(at 182.88 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12254,7 +12254,7 @@
 			)
 		)
 		(property "COMPTYPE" ""
-			(at 166.37 83.82 0)
+			(at 182.88 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12265,7 +12265,7 @@
 			)
 		)
 		(property "HIGH-RELIABILITY" ""
-			(at 166.37 83.82 0)
+			(at 182.88 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12276,7 +12276,7 @@
 			)
 		)
 		(property "PACKAGETOPMARKING" ""
-			(at 166.37 83.82 0)
+			(at 182.88 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12287,7 +12287,7 @@
 			)
 		)
 		(property "PINCOUNT" ""
-			(at 166.37 83.82 0)
+			(at 182.88 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12298,7 +12298,7 @@
 			)
 		)
 		(property "POWERWISE" ""
-			(at 166.37 83.82 0)
+			(at 182.88 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12309,7 +12309,7 @@
 			)
 		)
 		(property "RESISTANCE TOLERANCE" ""
-			(at 166.37 83.82 0)
+			(at 182.88 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12646,7 +12646,7 @@
 	)
 	(symbol
 		(lib_id "LEARNSAT_POBOY_v3.2.0-altium-import:GND_POWER_GROUND")
-		(at 128.27 157.48 0)
+		(at 138.43 157.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12656,7 +12656,7 @@
 		(dnp no)
 		(uuid "910e19bc-a436-49cd-b54a-34435c1ff9dd")
 		(property "Reference" "#PWR0122"
-			(at 128.27 157.48 0)
+			(at 138.43 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12667,7 +12667,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 128.27 163.83 0)
+			(at 138.43 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12677,7 +12677,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 128.27 157.48 0)
+			(at 138.43 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12687,7 +12687,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 128.27 157.48 0)
+			(at 138.43 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12697,7 +12697,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 128.27 157.48 0)
+			(at 138.43 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12720,7 +12720,7 @@
 	)
 	(symbol
 		(lib_id "Altium Content Vault:root_1_RES_Altium Content Vault_0")
-		(at 57.15 134.62 0)
+		(at 67.31 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12730,7 +12730,7 @@
 		(dnp no)
 		(uuid "935be5c7-e889-438f-988d-8e14eb962f7a")
 		(property "Reference" "RLED2"
-			(at 60.452 131.826 0)
+			(at 70.612 131.826 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12741,7 +12741,7 @@
 			)
 		)
 		(property "Value" "240"
-			(at 60.452 134.366 0)
+			(at 70.612 134.366 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12752,7 +12752,7 @@
 			)
 		)
 		(property "Footprint" "Vault:RESC1608X55X30NL20T20"
-			(at 57.15 134.62 0)
+			(at 67.31 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12763,7 +12763,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 57.15 134.62 0)
+			(at 67.31 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12774,7 +12774,7 @@
 			)
 		)
 		(property "Description" "240 Ohm 0603\r\nERA3AEB244V"
-			(at 57.15 134.62 0)
+			(at 67.31 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12785,7 +12785,7 @@
 			)
 		)
 		(property "PART NUMBER" "ERA3AEB244V"
-			(at 58.928 126.492 0)
+			(at 69.088 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12797,7 +12797,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Panasonic"
-			(at 58.928 126.492 0)
+			(at 69.088 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12809,7 +12809,7 @@
 			)
 		)
 		(property "CODE_IPC" ""
-			(at 57.15 134.62 0)
+			(at 67.31 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12820,7 +12820,7 @@
 			)
 		)
 		(property "CODE_JEDEC" ""
-			(at 57.15 134.62 0)
+			(at 67.31 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12831,7 +12831,7 @@
 			)
 		)
 		(property "COMPTYPE" ""
-			(at 57.15 134.62 0)
+			(at 67.31 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12842,7 +12842,7 @@
 			)
 		)
 		(property "HIGH-RELIABILITY" ""
-			(at 57.15 134.62 0)
+			(at 67.31 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12853,7 +12853,7 @@
 			)
 		)
 		(property "PACKAGETOPMARKING" ""
-			(at 57.15 134.62 0)
+			(at 67.31 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12864,7 +12864,7 @@
 			)
 		)
 		(property "PINCOUNT" ""
-			(at 57.15 134.62 0)
+			(at 67.31 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12875,7 +12875,7 @@
 			)
 		)
 		(property "POWERWISE" ""
-			(at 57.15 134.62 0)
+			(at 67.31 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12886,7 +12886,7 @@
 			)
 		)
 		(property "RESISTANCE TOLERANCE" ""
-			(at 57.15 134.62 0)
+			(at 67.31 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12913,7 +12913,7 @@
 	)
 	(symbol
 		(lib_id "Altium Content Vault:root_3_8706943c75ba83719d021d2fdc84c58_Altium Content Vault")
-		(at 12.7 139.7 0)
+		(at 22.86 139.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12923,7 +12923,7 @@
 		(dnp no)
 		(uuid "998c7beb-6982-4023-9aa0-8f28cf248893")
 		(property "Reference" "LED4"
-			(at 18.542 146.304 0)
+			(at 28.702 146.304 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12934,7 +12934,7 @@
 			)
 		)
 		(property "Value" "HSMS-C150"
-			(at 18.542 148.844 0)
+			(at 28.702 148.844 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12945,7 +12945,7 @@
 			)
 		)
 		(property "Footprint" "Vault:FP-HSMS-C150-MFG"
-			(at 12.7 139.7 0)
+			(at 22.86 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12956,7 +12956,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 12.7 139.7 0)
+			(at 22.86 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12967,7 +12967,7 @@
 			)
 		)
 		(property "Description" "LED RED DIFFUSED CHIP SMD"
-			(at 12.7 139.7 0)
+			(at 22.86 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12978,7 +12978,7 @@
 			)
 		)
 		(property "NUMBER OF PINS" "2"
-			(at 9.906 139.192 0)
+			(at 20.066 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12990,7 +12990,7 @@
 			)
 		)
 		(property "COLOR" "Red"
-			(at 9.906 139.192 0)
+			(at 20.066 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13002,7 +13002,7 @@
 			)
 		)
 		(property "LEAD FREE" "Lead Free"
-			(at 9.906 139.192 0)
+			(at 20.066 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13014,7 +13014,7 @@
 			)
 		)
 		(property "LUMINOUS INTENSITY" "10mcd"
-			(at 9.906 139.192 0)
+			(at 20.066 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13026,7 +13026,7 @@
 			)
 		)
 		(property "POWER DISSIPATION" "65mW"
-			(at 9.906 139.192 0)
+			(at 20.066 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13038,7 +13038,7 @@
 			)
 		)
 		(property "VIEWING ANGLE" "170°"
-			(at 9.906 139.192 0)
+			(at 20.066 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13050,7 +13050,7 @@
 			)
 		)
 		(property "WIDTH" "1.6mm"
-			(at 9.906 139.192 0)
+			(at 20.066 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13062,7 +13062,7 @@
 			)
 		)
 		(property "LENGTH" "3.2mm"
-			(at 9.906 139.192 0)
+			(at 20.066 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13074,7 +13074,7 @@
 			)
 		)
 		(property "REACH SVHC" "No SVHC"
-			(at 9.906 139.192 0)
+			(at 20.066 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13086,7 +13086,7 @@
 			)
 		)
 		(property "HEIGHT" "1.1mm"
-			(at 9.906 139.192 0)
+			(at 20.066 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13098,7 +13098,7 @@
 			)
 		)
 		(property "DEPTH" "1.6mm"
-			(at 9.906 139.192 0)
+			(at 20.066 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13110,7 +13110,7 @@
 			)
 		)
 		(property "POWER RATING" "65mW"
-			(at 9.906 139.192 0)
+			(at 20.066 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13122,7 +13122,7 @@
 			)
 		)
 		(property "NUMBER OF ELEMENTS" "1"
-			(at 9.906 139.192 0)
+			(at 20.066 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13134,7 +13134,7 @@
 			)
 		)
 		(property "FORWARD CURRENT" "20mA"
-			(at 9.906 139.192 0)
+			(at 20.066 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13146,7 +13146,7 @@
 			)
 		)
 		(property "LENS COLOR" "White"
-			(at 9.906 139.192 0)
+			(at 20.066 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13158,7 +13158,7 @@
 			)
 		)
 		(property "LENS STYLE" "Rectangular"
-			(at 9.906 139.192 0)
+			(at 20.066 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13170,7 +13170,7 @@
 			)
 		)
 		(property "WAVELENGTH" "626nm"
-			(at 9.906 139.192 0)
+			(at 20.066 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13182,7 +13182,7 @@
 			)
 		)
 		(property "PACKAGE QUANTITY" "1"
-			(at 9.906 139.192 0)
+			(at 20.066 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13194,7 +13194,7 @@
 			)
 		)
 		(property "ILLUMINATION COLOR" "Red"
-			(at 9.906 139.192 0)
+			(at 20.066 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13206,7 +13206,7 @@
 			)
 		)
 		(property "RADIATION HARDENING" "No"
-			(at 9.906 139.192 0)
+			(at 20.066 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13218,7 +13218,7 @@
 			)
 		)
 		(property "FORWARD VOLTAGE" "2.1V"
-			(at 9.906 139.192 0)
+			(at 20.066 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13230,7 +13230,7 @@
 			)
 		)
 		(property "CASE CODE (IMPERIAL)" "1206"
-			(at 9.906 139.192 0)
+			(at 20.066 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13242,7 +13242,7 @@
 			)
 		)
 		(property "MAX OPERATING TEMPERATURE" "85°C"
-			(at 9.906 139.192 0)
+			(at 20.066 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13254,7 +13254,7 @@
 			)
 		)
 		(property "TEST CURRENT" "20mA"
-			(at 9.906 139.192 0)
+			(at 20.066 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13266,7 +13266,7 @@
 			)
 		)
 		(property "CASE/PACKAGE" "1206"
-			(at 9.906 139.192 0)
+			(at 20.066 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13278,7 +13278,7 @@
 			)
 		)
 		(property "LENS TRANSPARENCY" "Diffused"
-			(at 9.906 139.192 0)
+			(at 20.066 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13290,7 +13290,7 @@
 			)
 		)
 		(property "NUMBER OF LEDS" "1"
-			(at 9.906 139.192 0)
+			(at 20.066 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13302,7 +13302,7 @@
 			)
 		)
 		(property "REVERSE VOLTAGE" "5V"
-			(at 9.906 139.192 0)
+			(at 20.066 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13314,7 +13314,7 @@
 			)
 		)
 		(property "PACKAGING" "Tape and Reel"
-			(at 9.906 139.192 0)
+			(at 20.066 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13326,7 +13326,7 @@
 			)
 		)
 		(property "MOUNT" "Surface Mount"
-			(at 9.906 139.192 0)
+			(at 20.066 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13338,7 +13338,7 @@
 			)
 		)
 		(property "MIN OPERATING TEMPERATURE" "-40°C"
-			(at 9.906 139.192 0)
+			(at 20.066 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13350,7 +13350,7 @@
 			)
 		)
 		(property "CASE CODE (METRIC)" "3216"
-			(at 9.906 139.192 0)
+			(at 20.066 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13362,7 +13362,7 @@
 			)
 		)
 		(property "DOMINANT WAVELENGTH" "626nm"
-			(at 9.906 139.192 0)
+			(at 20.066 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13374,7 +13374,7 @@
 			)
 		)
 		(property "CODE_IPC" ""
-			(at 12.7 139.7 0)
+			(at 22.86 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13385,7 +13385,7 @@
 			)
 		)
 		(property "CODE_JEDEC" ""
-			(at 12.7 139.7 0)
+			(at 22.86 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13396,7 +13396,7 @@
 			)
 		)
 		(property "COMPTYPE" ""
-			(at 12.7 139.7 0)
+			(at 22.86 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13407,7 +13407,7 @@
 			)
 		)
 		(property "HIGH-RELIABILITY" ""
-			(at 12.7 139.7 0)
+			(at 22.86 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13418,7 +13418,7 @@
 			)
 		)
 		(property "PACKAGETOPMARKING" ""
-			(at 12.7 139.7 0)
+			(at 22.86 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13429,7 +13429,7 @@
 			)
 		)
 		(property "PINCOUNT" ""
-			(at 12.7 139.7 0)
+			(at 22.86 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13440,7 +13440,7 @@
 			)
 		)
 		(property "POWERWISE" ""
-			(at 12.7 139.7 0)
+			(at 22.86 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13451,7 +13451,7 @@
 			)
 		)
 		(property "RESISTANCE TOLERANCE" ""
-			(at 12.7 139.7 0)
+			(at 22.86 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13478,7 +13478,7 @@
 	)
 	(symbol
 		(lib_id "LEARNSAT_POBOY_v3.2.0-altium-import:GND_POWER_GROUND")
-		(at 106.68 157.48 0)
+		(at 116.84 157.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13488,7 +13488,7 @@
 		(dnp no)
 		(uuid "9ad83179-f52d-47dd-aa27-c3f5098ad2a3")
 		(property "Reference" "#PWR0121"
-			(at 106.68 157.48 0)
+			(at 116.84 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13499,7 +13499,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 106.68 163.83 0)
+			(at 116.84 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13509,7 +13509,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 106.68 157.48 0)
+			(at 116.84 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13519,7 +13519,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 157.48 0)
+			(at 116.84 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13529,7 +13529,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 106.68 157.48 0)
+			(at 116.84 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13552,7 +13552,7 @@
 	)
 	(symbol
 		(lib_id "Altium Content Vault:root_3_8706943c75ba83719d021d2fdc84c58_Altium Content Vault")
-		(at 33.02 139.7 0)
+		(at 43.18 139.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13562,7 +13562,7 @@
 		(dnp no)
 		(uuid "9ae45b00-420f-425c-a01e-84d5e3a86dec")
 		(property "Reference" "LED1"
-			(at 38.862 146.304 0)
+			(at 49.022 146.304 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13573,7 +13573,7 @@
 			)
 		)
 		(property "Value" "HSMS-C150"
-			(at 38.862 148.844 0)
+			(at 49.022 148.844 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13584,7 +13584,7 @@
 			)
 		)
 		(property "Footprint" "Vault:FP-HSMS-C150-MFG"
-			(at 33.02 139.7 0)
+			(at 43.18 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13595,7 +13595,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 33.02 139.7 0)
+			(at 43.18 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13606,7 +13606,7 @@
 			)
 		)
 		(property "Description" "LED RED DIFFUSED CHIP SMD"
-			(at 33.02 139.7 0)
+			(at 43.18 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13617,7 +13617,7 @@
 			)
 		)
 		(property "NUMBER OF PINS" "2"
-			(at 30.226 139.192 0)
+			(at 40.386 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13629,7 +13629,7 @@
 			)
 		)
 		(property "COLOR" "Red"
-			(at 30.226 139.192 0)
+			(at 40.386 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13641,7 +13641,7 @@
 			)
 		)
 		(property "LEAD FREE" "Lead Free"
-			(at 30.226 139.192 0)
+			(at 40.386 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13653,7 +13653,7 @@
 			)
 		)
 		(property "LUMINOUS INTENSITY" "10mcd"
-			(at 30.226 139.192 0)
+			(at 40.386 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13665,7 +13665,7 @@
 			)
 		)
 		(property "POWER DISSIPATION" "65mW"
-			(at 30.226 139.192 0)
+			(at 40.386 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13677,7 +13677,7 @@
 			)
 		)
 		(property "VIEWING ANGLE" "170°"
-			(at 30.226 139.192 0)
+			(at 40.386 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13689,7 +13689,7 @@
 			)
 		)
 		(property "WIDTH" "1.6mm"
-			(at 30.226 139.192 0)
+			(at 40.386 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13701,7 +13701,7 @@
 			)
 		)
 		(property "LENGTH" "3.2mm"
-			(at 30.226 139.192 0)
+			(at 40.386 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13713,7 +13713,7 @@
 			)
 		)
 		(property "REACH SVHC" "No SVHC"
-			(at 30.226 139.192 0)
+			(at 40.386 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13725,7 +13725,7 @@
 			)
 		)
 		(property "HEIGHT" "1.1mm"
-			(at 30.226 139.192 0)
+			(at 40.386 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13737,7 +13737,7 @@
 			)
 		)
 		(property "DEPTH" "1.6mm"
-			(at 30.226 139.192 0)
+			(at 40.386 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13749,7 +13749,7 @@
 			)
 		)
 		(property "POWER RATING" "65mW"
-			(at 30.226 139.192 0)
+			(at 40.386 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13761,7 +13761,7 @@
 			)
 		)
 		(property "NUMBER OF ELEMENTS" "1"
-			(at 30.226 139.192 0)
+			(at 40.386 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13773,7 +13773,7 @@
 			)
 		)
 		(property "FORWARD CURRENT" "20mA"
-			(at 30.226 139.192 0)
+			(at 40.386 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13785,7 +13785,7 @@
 			)
 		)
 		(property "LENS COLOR" "White"
-			(at 30.226 139.192 0)
+			(at 40.386 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13797,7 +13797,7 @@
 			)
 		)
 		(property "LENS STYLE" "Rectangular"
-			(at 30.226 139.192 0)
+			(at 40.386 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13809,7 +13809,7 @@
 			)
 		)
 		(property "WAVELENGTH" "626nm"
-			(at 30.226 139.192 0)
+			(at 40.386 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13821,7 +13821,7 @@
 			)
 		)
 		(property "PACKAGE QUANTITY" "1"
-			(at 30.226 139.192 0)
+			(at 40.386 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13833,7 +13833,7 @@
 			)
 		)
 		(property "ILLUMINATION COLOR" "Red"
-			(at 30.226 139.192 0)
+			(at 40.386 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13845,7 +13845,7 @@
 			)
 		)
 		(property "RADIATION HARDENING" "No"
-			(at 30.226 139.192 0)
+			(at 40.386 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13857,7 +13857,7 @@
 			)
 		)
 		(property "FORWARD VOLTAGE" "2.1V"
-			(at 30.226 139.192 0)
+			(at 40.386 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13869,7 +13869,7 @@
 			)
 		)
 		(property "CASE CODE (IMPERIAL)" "1206"
-			(at 30.226 139.192 0)
+			(at 40.386 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13881,7 +13881,7 @@
 			)
 		)
 		(property "MAX OPERATING TEMPERATURE" "85°C"
-			(at 30.226 139.192 0)
+			(at 40.386 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13893,7 +13893,7 @@
 			)
 		)
 		(property "TEST CURRENT" "20mA"
-			(at 30.226 139.192 0)
+			(at 40.386 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13905,7 +13905,7 @@
 			)
 		)
 		(property "CASE/PACKAGE" "1206"
-			(at 30.226 139.192 0)
+			(at 40.386 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13917,7 +13917,7 @@
 			)
 		)
 		(property "LENS TRANSPARENCY" "Diffused"
-			(at 30.226 139.192 0)
+			(at 40.386 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13929,7 +13929,7 @@
 			)
 		)
 		(property "NUMBER OF LEDS" "1"
-			(at 30.226 139.192 0)
+			(at 40.386 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13941,7 +13941,7 @@
 			)
 		)
 		(property "REVERSE VOLTAGE" "5V"
-			(at 30.226 139.192 0)
+			(at 40.386 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13953,7 +13953,7 @@
 			)
 		)
 		(property "PACKAGING" "Tape and Reel"
-			(at 30.226 139.192 0)
+			(at 40.386 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13965,7 +13965,7 @@
 			)
 		)
 		(property "MOUNT" "Surface Mount"
-			(at 30.226 139.192 0)
+			(at 40.386 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13977,7 +13977,7 @@
 			)
 		)
 		(property "MIN OPERATING TEMPERATURE" "-40°C"
-			(at 30.226 139.192 0)
+			(at 40.386 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13989,7 +13989,7 @@
 			)
 		)
 		(property "CASE CODE (METRIC)" "3216"
-			(at 30.226 139.192 0)
+			(at 40.386 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14001,7 +14001,7 @@
 			)
 		)
 		(property "DOMINANT WAVELENGTH" "626nm"
-			(at 30.226 139.192 0)
+			(at 40.386 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14013,7 +14013,7 @@
 			)
 		)
 		(property "CODE_IPC" ""
-			(at 33.02 139.7 0)
+			(at 43.18 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14024,7 +14024,7 @@
 			)
 		)
 		(property "CODE_JEDEC" ""
-			(at 33.02 139.7 0)
+			(at 43.18 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14035,7 +14035,7 @@
 			)
 		)
 		(property "COMPTYPE" ""
-			(at 33.02 139.7 0)
+			(at 43.18 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14046,7 +14046,7 @@
 			)
 		)
 		(property "HIGH-RELIABILITY" ""
-			(at 33.02 139.7 0)
+			(at 43.18 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14057,7 +14057,7 @@
 			)
 		)
 		(property "PACKAGETOPMARKING" ""
-			(at 33.02 139.7 0)
+			(at 43.18 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14068,7 +14068,7 @@
 			)
 		)
 		(property "PINCOUNT" ""
-			(at 33.02 139.7 0)
+			(at 43.18 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14079,7 +14079,7 @@
 			)
 		)
 		(property "POWERWISE" ""
-			(at 33.02 139.7 0)
+			(at 43.18 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14090,7 +14090,7 @@
 			)
 		)
 		(property "RESISTANCE TOLERANCE" ""
-			(at 33.02 139.7 0)
+			(at 43.18 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14117,7 +14117,7 @@
 	)
 	(symbol
 		(lib_id "LEARNSAT_POBOY_v3.2.0-altium-import:GND_POWER_GROUND")
-		(at 77.47 59.69 0)
+		(at 90.17 53.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14127,7 +14127,7 @@
 		(dnp no)
 		(uuid "a764d4f4-e634-4309-ac8e-bca08c3c4bd1")
 		(property "Reference" "#PWR0118"
-			(at 77.47 59.69 0)
+			(at 90.17 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14138,7 +14138,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 77.47 66.04 0)
+			(at 90.17 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14148,7 +14148,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 77.47 59.69 0)
+			(at 90.17 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14158,7 +14158,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 77.47 59.69 0)
+			(at 90.17 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14168,7 +14168,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 77.47 59.69 0)
+			(at 90.17 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14191,7 +14191,7 @@
 	)
 	(symbol
 		(lib_id "LEARNSAT_POBOY_v3.2.0-altium-import:GND_POWER_GROUND")
-		(at 135.89 102.87 0)
+		(at 148.59 96.52 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14201,7 +14201,7 @@
 		(dnp no)
 		(uuid "bac590d6-1e32-4e87-84ef-40c2a2e3e421")
 		(property "Reference" "#PWR0125"
-			(at 135.89 102.87 0)
+			(at 148.59 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14212,7 +14212,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 135.89 109.22 0)
+			(at 148.59 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14222,7 +14222,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 135.89 102.87 0)
+			(at 148.59 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14232,7 +14232,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 135.89 102.87 0)
+			(at 148.59 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14242,7 +14242,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 135.89 102.87 0)
+			(at 148.59 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14803,7 +14803,7 @@
 	)
 	(symbol
 		(lib_id "Altium Content Vault:root_1_SMTC-SSQ-126-22-X-D_Altium Content Vault")
-		(at 33.02 110.49 0)
+		(at 45.72 104.14 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14813,7 +14813,7 @@
 		(dnp no)
 		(uuid "c82c6e58-099f-4416-ad08-f9ae42901704")
 		(property "Reference" "H1"
-			(at 32.766 41.656 0)
+			(at 45.466 35.306 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14824,7 +14824,7 @@
 			)
 		)
 		(property "Value" "SSQ-126-22-G-D"
-			(at 32.766 113.284 0)
+			(at 45.466 106.934 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14835,7 +14835,7 @@
 			)
 		)
 		(property "Footprint" "Vault:SMTC-SSQ-126-22-X-D"
-			(at 33.02 110.49 0)
+			(at 45.72 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14846,7 +14846,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 33.02 110.49 0)
+			(at 45.72 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14857,7 +14857,7 @@
 			)
 		)
 		(property "Description" "SQ Post Socket, Through-hole, Vertical, -55 to 125 degC, 2.54 mm Pitch, 52-Pin, Female, RoHS"
-			(at 33.02 110.49 0)
+			(at 45.72 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14868,7 +14868,7 @@
 			)
 		)
 		(property "COMPONENTLINK1DESCRIPTION" "Manufacturer URL"
-			(at 27.432 41.656 0)
+			(at 40.132 35.306 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14880,7 +14880,7 @@
 			)
 		)
 		(property "COMPONENTLINK3DESCRIPTION" "Package Specification"
-			(at 27.432 41.656 0)
+			(at 40.132 35.306 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14892,7 +14892,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Samtec"
-			(at 27.432 41.656 0)
+			(at 40.132 35.306 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14904,7 +14904,7 @@
 			)
 		)
 		(property "PACKAGEVERSION" "BD, 6/1987"
-			(at 27.432 41.656 0)
+			(at 40.132 35.306 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14916,7 +14916,7 @@
 			)
 		)
 		(property "COMPONENTLINK2URL" "http://www.samtec.com/documents/webfiles/pdf/SSQ_TH.PDF"
-			(at 27.432 41.656 0)
+			(at 40.132 35.306 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14928,7 +14928,7 @@
 			)
 		)
 		(property "TEMPERATURE RANGE" "-55 to 125 degC"
-			(at 27.432 41.656 0)
+			(at 40.132 35.306 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14940,7 +14940,7 @@
 			)
 		)
 		(property "PACKAGEDESCRIPTION" "Assembly, Socket Strip .025[0.64] SQ Tail"
-			(at 27.432 41.656 0)
+			(at 40.132 35.306 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14952,7 +14952,7 @@
 			)
 		)
 		(property "MOUNTING TECHNOLOGY" "Through-hole"
-			(at 27.432 41.656 0)
+			(at 40.132 35.306 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14964,7 +14964,7 @@
 			)
 		)
 		(property "COMPONENTLINK3URL" "http://www.samtec.com/documents/webfiles/cpdf/SSQ-1XX-XX-XXX-X-XX-XXX-XX-X-MKT.pdf"
-			(at 27.432 41.656 0)
+			(at 40.132 35.306 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14976,7 +14976,7 @@
 			)
 		)
 		(property "PARTNUMBER" "SSQ-126-22-G-D"
-			(at 27.432 41.656 0)
+			(at 40.132 35.306 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14988,7 +14988,7 @@
 			)
 		)
 		(property "COMPONENTLINK2DESCRIPTION" "Datasheet"
-			(at 27.432 41.656 0)
+			(at 40.132 35.306 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15000,7 +15000,7 @@
 			)
 		)
 		(property "COMPONENTLINK1URL" "http://www.samtec.com"
-			(at 27.432 41.656 0)
+			(at 40.132 35.306 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15012,7 +15012,7 @@
 			)
 		)
 		(property "PITCH" "2.54 mm"
-			(at 27.432 41.656 0)
+			(at 40.132 35.306 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15024,7 +15024,7 @@
 			)
 		)
 		(property "DATASHEETVERSION" "F-214"
-			(at 27.432 41.656 0)
+			(at 40.132 35.306 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15036,7 +15036,7 @@
 			)
 		)
 		(property "ROHS" "True"
-			(at 27.432 41.656 0)
+			(at 40.132 35.306 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15048,7 +15048,7 @@
 			)
 		)
 		(property "ORIENTATION" "Vertical"
-			(at 27.432 41.656 0)
+			(at 40.132 35.306 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15060,7 +15060,7 @@
 			)
 		)
 		(property "PACKAGEREFERENCE" "SSQ-126-22-X-D"
-			(at 27.432 41.656 0)
+			(at 40.132 35.306 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15072,7 +15072,7 @@
 			)
 		)
 		(property "CODE_IPC" ""
-			(at 33.02 110.49 0)
+			(at 45.72 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15083,7 +15083,7 @@
 			)
 		)
 		(property "CODE_JEDEC" ""
-			(at 33.02 110.49 0)
+			(at 45.72 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15094,7 +15094,7 @@
 			)
 		)
 		(property "COMPTYPE" ""
-			(at 33.02 110.49 0)
+			(at 45.72 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15105,7 +15105,7 @@
 			)
 		)
 		(property "HIGH-RELIABILITY" ""
-			(at 33.02 110.49 0)
+			(at 45.72 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15116,7 +15116,7 @@
 			)
 		)
 		(property "PACKAGETOPMARKING" ""
-			(at 33.02 110.49 0)
+			(at 45.72 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15127,7 +15127,7 @@
 			)
 		)
 		(property "PINCOUNT" ""
-			(at 33.02 110.49 0)
+			(at 45.72 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15138,7 +15138,7 @@
 			)
 		)
 		(property "POWERWISE" ""
-			(at 33.02 110.49 0)
+			(at 45.72 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15149,7 +15149,7 @@
 			)
 		)
 		(property "RESISTANCE TOLERANCE" ""
-			(at 33.02 110.49 0)
+			(at 45.72 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15618,7 +15618,7 @@
 	)
 	(symbol
 		(lib_id "University of Georgia:root_0_CMP-001-0001-4_University of Georgia")
-		(at 166.37 76.2 0)
+		(at 182.88 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15628,7 +15628,7 @@
 		(dnp no)
 		(uuid "d2c941f1-bc66-4c3e-b8e2-aaab72b53f7b")
 		(property "Reference" "311"
-			(at 168.656 75.057 0)
+			(at 185.166 72.517 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15639,7 +15639,7 @@
 			)
 		)
 		(property "Value" "TPAD6R"
-			(at 168.656 79.883 0)
+			(at 185.166 77.343 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15650,7 +15650,7 @@
 			)
 		)
 		(property "Footprint" "Vault:TP06R"
-			(at 166.37 76.2 0)
+			(at 182.88 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15661,7 +15661,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 166.37 76.2 0)
+			(at 182.88 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15672,7 +15672,7 @@
 			)
 		)
 		(property "Description" "0.6mm round"
-			(at 166.37 76.2 0)
+			(at 182.88 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15683,7 +15683,7 @@
 			)
 		)
 		(property "PINS" "1"
-			(at 165.862 73.66 0)
+			(at 182.372 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15695,7 +15695,7 @@
 			)
 		)
 		(property "MIN OPERATING TEMPERATURE" ""
-			(at 165.862 73.66 0)
+			(at 182.372 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15707,7 +15707,7 @@
 			)
 		)
 		(property "MOUNTING TECHNOLOGY" ""
-			(at 165.862 73.66 0)
+			(at 182.372 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15719,7 +15719,7 @@
 			)
 		)
 		(property "MAX OPERATING TEMPERATURE" ""
-			(at 165.862 73.66 0)
+			(at 182.372 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15731,7 +15731,7 @@
 			)
 		)
 		(property "CASE/PACKAGE" ""
-			(at 165.862 73.66 0)
+			(at 182.372 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15743,7 +15743,7 @@
 			)
 		)
 		(property "ROHS COMPLIANT" ""
-			(at 165.862 73.66 0)
+			(at 182.372 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15755,7 +15755,7 @@
 			)
 		)
 		(property "CODE_IPC" ""
-			(at 166.37 76.2 0)
+			(at 182.88 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15766,7 +15766,7 @@
 			)
 		)
 		(property "CODE_JEDEC" ""
-			(at 166.37 76.2 0)
+			(at 182.88 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15777,7 +15777,7 @@
 			)
 		)
 		(property "COMPTYPE" ""
-			(at 166.37 76.2 0)
+			(at 182.88 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15788,7 +15788,7 @@
 			)
 		)
 		(property "HIGH-RELIABILITY" ""
-			(at 166.37 76.2 0)
+			(at 182.88 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15799,7 +15799,7 @@
 			)
 		)
 		(property "PACKAGETOPMARKING" ""
-			(at 166.37 76.2 0)
+			(at 182.88 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15810,7 +15810,7 @@
 			)
 		)
 		(property "PINCOUNT" ""
-			(at 166.37 76.2 0)
+			(at 182.88 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15821,7 +15821,7 @@
 			)
 		)
 		(property "POWERWISE" ""
-			(at 166.37 76.2 0)
+			(at 182.88 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15832,7 +15832,7 @@
 			)
 		)
 		(property "RESISTANCE TOLERANCE" ""
-			(at 166.37 76.2 0)
+			(at 182.88 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15856,7 +15856,7 @@
 	)
 	(symbol
 		(lib_id "LEARNSAT_POBOY_v3.2.0-altium-import:GND_POWER_GROUND")
-		(at 71.12 80.01 0)
+		(at 83.82 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15866,7 +15866,7 @@
 		(dnp no)
 		(uuid "d4beb501-d4dc-49a7-85c5-e979a1023a33")
 		(property "Reference" "#PWR0115"
-			(at 71.12 80.01 0)
+			(at 83.82 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15877,7 +15877,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 71.12 86.36 0)
+			(at 83.82 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15887,7 +15887,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 71.12 80.01 0)
+			(at 83.82 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15897,7 +15897,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 71.12 80.01 0)
+			(at 83.82 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15907,7 +15907,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 71.12 80.01 0)
+			(at 83.82 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15930,7 +15930,7 @@
 	)
 	(symbol
 		(lib_id "Altium Content Vault:root_1_SMTC-SSQ-126-22-X-D_Altium Content Vault")
-		(at 99.06 110.49 0)
+		(at 111.76 104.14 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15940,7 +15940,7 @@
 		(dnp no)
 		(uuid "d775ffc5-bda7-476e-9377-ca2aa2d47c76")
 		(property "Reference" "H2"
-			(at 98.806 41.656 0)
+			(at 111.506 35.306 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15951,7 +15951,7 @@
 			)
 		)
 		(property "Value" "SSQ-126-22-G-D"
-			(at 98.806 113.284 0)
+			(at 111.506 106.934 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15962,7 +15962,7 @@
 			)
 		)
 		(property "Footprint" "Vault:SMTC-SSQ-126-22-X-D"
-			(at 99.06 110.49 0)
+			(at 111.76 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15973,7 +15973,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 99.06 110.49 0)
+			(at 111.76 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15984,7 +15984,7 @@
 			)
 		)
 		(property "Description" "SQ Post Socket, Through-hole, Vertical, -55 to 125 degC, 2.54 mm Pitch, 52-Pin, Female, RoHS"
-			(at 99.06 110.49 0)
+			(at 111.76 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15995,7 +15995,7 @@
 			)
 		)
 		(property "COMPONENTLINK1DESCRIPTION" "Manufacturer URL"
-			(at 93.472 41.656 0)
+			(at 106.172 35.306 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16007,7 +16007,7 @@
 			)
 		)
 		(property "COMPONENTLINK3DESCRIPTION" "Package Specification"
-			(at 93.472 41.656 0)
+			(at 106.172 35.306 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16019,7 +16019,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Samtec"
-			(at 93.472 41.656 0)
+			(at 106.172 35.306 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16031,7 +16031,7 @@
 			)
 		)
 		(property "PACKAGEVERSION" "BD, 6/1987"
-			(at 93.472 41.656 0)
+			(at 106.172 35.306 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16043,7 +16043,7 @@
 			)
 		)
 		(property "COMPONENTLINK2URL" "http://www.samtec.com/documents/webfiles/pdf/SSQ_TH.PDF"
-			(at 93.472 41.656 0)
+			(at 106.172 35.306 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16055,7 +16055,7 @@
 			)
 		)
 		(property "TEMPERATURE RANGE" "-55 to 125 degC"
-			(at 93.472 41.656 0)
+			(at 106.172 35.306 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16067,7 +16067,7 @@
 			)
 		)
 		(property "PACKAGEDESCRIPTION" "Assembly, Socket Strip .025[0.64] SQ Tail"
-			(at 93.472 41.656 0)
+			(at 106.172 35.306 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16079,7 +16079,7 @@
 			)
 		)
 		(property "MOUNTING TECHNOLOGY" "Through-hole"
-			(at 93.472 41.656 0)
+			(at 106.172 35.306 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16091,7 +16091,7 @@
 			)
 		)
 		(property "COMPONENTLINK3URL" "http://www.samtec.com/documents/webfiles/cpdf/SSQ-1XX-XX-XXX-X-XX-XXX-XX-X-MKT.pdf"
-			(at 93.472 41.656 0)
+			(at 106.172 35.306 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16103,7 +16103,7 @@
 			)
 		)
 		(property "PARTNUMBER" "SSQ-126-22-G-D"
-			(at 93.472 41.656 0)
+			(at 106.172 35.306 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16115,7 +16115,7 @@
 			)
 		)
 		(property "COMPONENTLINK2DESCRIPTION" "Datasheet"
-			(at 93.472 41.656 0)
+			(at 106.172 35.306 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16127,7 +16127,7 @@
 			)
 		)
 		(property "COMPONENTLINK1URL" "http://www.samtec.com"
-			(at 93.472 41.656 0)
+			(at 106.172 35.306 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16139,7 +16139,7 @@
 			)
 		)
 		(property "PITCH" "2.54 mm"
-			(at 93.472 41.656 0)
+			(at 106.172 35.306 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16151,7 +16151,7 @@
 			)
 		)
 		(property "DATASHEETVERSION" "F-214"
-			(at 93.472 41.656 0)
+			(at 106.172 35.306 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16163,7 +16163,7 @@
 			)
 		)
 		(property "ROHS" "True"
-			(at 93.472 41.656 0)
+			(at 106.172 35.306 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16175,7 +16175,7 @@
 			)
 		)
 		(property "ORIENTATION" "Vertical"
-			(at 93.472 41.656 0)
+			(at 106.172 35.306 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16187,7 +16187,7 @@
 			)
 		)
 		(property "PACKAGEREFERENCE" "SSQ-126-22-X-D"
-			(at 93.472 41.656 0)
+			(at 106.172 35.306 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16199,7 +16199,7 @@
 			)
 		)
 		(property "CODE_IPC" ""
-			(at 99.06 110.49 0)
+			(at 111.76 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16210,7 +16210,7 @@
 			)
 		)
 		(property "CODE_JEDEC" ""
-			(at 99.06 110.49 0)
+			(at 111.76 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16221,7 +16221,7 @@
 			)
 		)
 		(property "COMPTYPE" ""
-			(at 99.06 110.49 0)
+			(at 111.76 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16232,7 +16232,7 @@
 			)
 		)
 		(property "HIGH-RELIABILITY" ""
-			(at 99.06 110.49 0)
+			(at 111.76 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16243,7 +16243,7 @@
 			)
 		)
 		(property "PACKAGETOPMARKING" ""
-			(at 99.06 110.49 0)
+			(at 111.76 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16254,7 +16254,7 @@
 			)
 		)
 		(property "PINCOUNT" ""
-			(at 99.06 110.49 0)
+			(at 111.76 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16265,7 +16265,7 @@
 			)
 		)
 		(property "POWERWISE" ""
-			(at 99.06 110.49 0)
+			(at 111.76 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16276,7 +16276,7 @@
 			)
 		)
 		(property "RESISTANCE TOLERANCE" ""
-			(at 99.06 110.49 0)
+			(at 111.76 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16453,7 +16453,7 @@
 	)
 	(symbol
 		(lib_id "Altium Content Vault:root_1_RES_Altium Content Vault_0")
-		(at 78.74 134.62 0)
+		(at 88.9 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16463,7 +16463,7 @@
 		(dnp no)
 		(uuid "db43c22a-424d-4e84-bb87-a91929417ea5")
 		(property "Reference" "RLED5"
-			(at 82.042 131.826 0)
+			(at 92.202 131.826 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16474,7 +16474,7 @@
 			)
 		)
 		(property "Value" "240"
-			(at 82.042 134.366 0)
+			(at 92.202 134.366 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16485,7 +16485,7 @@
 			)
 		)
 		(property "Footprint" "Vault:RESC1608X55X30NL20T20"
-			(at 78.74 134.62 0)
+			(at 88.9 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16496,7 +16496,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 78.74 134.62 0)
+			(at 88.9 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16507,7 +16507,7 @@
 			)
 		)
 		(property "Description" "240 Ohm 0603\r\nERA3AEB244V"
-			(at 78.74 134.62 0)
+			(at 88.9 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16518,7 +16518,7 @@
 			)
 		)
 		(property "PART NUMBER" "ERA3AEB244V"
-			(at 80.518 126.492 0)
+			(at 90.678 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16530,7 +16530,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Panasonic"
-			(at 80.518 126.492 0)
+			(at 90.678 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16542,7 +16542,7 @@
 			)
 		)
 		(property "CODE_IPC" ""
-			(at 78.74 134.62 0)
+			(at 88.9 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16553,7 +16553,7 @@
 			)
 		)
 		(property "CODE_JEDEC" ""
-			(at 78.74 134.62 0)
+			(at 88.9 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16564,7 +16564,7 @@
 			)
 		)
 		(property "COMPTYPE" ""
-			(at 78.74 134.62 0)
+			(at 88.9 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16575,7 +16575,7 @@
 			)
 		)
 		(property "HIGH-RELIABILITY" ""
-			(at 78.74 134.62 0)
+			(at 88.9 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16586,7 +16586,7 @@
 			)
 		)
 		(property "PACKAGETOPMARKING" ""
-			(at 78.74 134.62 0)
+			(at 88.9 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16597,7 +16597,7 @@
 			)
 		)
 		(property "PINCOUNT" ""
-			(at 78.74 134.62 0)
+			(at 88.9 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16608,7 +16608,7 @@
 			)
 		)
 		(property "POWERWISE" ""
-			(at 78.74 134.62 0)
+			(at 88.9 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16619,7 +16619,7 @@
 			)
 		)
 		(property "RESISTANCE TOLERANCE" ""
-			(at 78.74 134.62 0)
+			(at 88.9 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16646,7 +16646,7 @@
 	)
 	(symbol
 		(lib_id "LEARNSAT_POBOY_v3.2.0-altium-import:GND_POWER_GROUND")
-		(at 33.02 157.48 0)
+		(at 43.18 157.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16656,7 +16656,7 @@
 		(dnp no)
 		(uuid "db6ee3d3-6069-44b7-9633-f1a544119dc1")
 		(property "Reference" "#PWR0112"
-			(at 33.02 157.48 0)
+			(at 43.18 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16667,7 +16667,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 33.02 163.83 0)
+			(at 43.18 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16677,7 +16677,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 33.02 157.48 0)
+			(at 43.18 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16687,7 +16687,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 33.02 157.48 0)
+			(at 43.18 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16697,7 +16697,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 33.02 157.48 0)
+			(at 43.18 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16720,7 +16720,7 @@
 	)
 	(symbol
 		(lib_id "LEARNSAT_POBOY_v3.2.0-altium-import:GND_POWER_GROUND")
-		(at 132.08 59.69 0)
+		(at 144.78 53.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16730,7 +16730,7 @@
 		(dnp no)
 		(uuid "de8c8d48-cd2b-4e95-8450-48519c26fb4e")
 		(property "Reference" "#PWR0123"
-			(at 132.08 59.69 0)
+			(at 144.78 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16741,7 +16741,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 132.08 66.04 0)
+			(at 144.78 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16751,7 +16751,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 132.08 59.69 0)
+			(at 144.78 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16761,7 +16761,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 59.69 0)
+			(at 144.78 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16771,7 +16771,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 132.08 59.69 0)
+			(at 144.78 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16794,7 +16794,7 @@
 	)
 	(symbol
 		(lib_id "Altium Content Vault:root_3_8706943c75ba83719d021d2fdc84c58_Altium Content Vault")
-		(at 106.68 139.7 0)
+		(at 116.84 139.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16804,7 +16804,7 @@
 		(dnp no)
 		(uuid "e5b6e290-b9e8-4dae-ab0d-e1e2d34e7bde")
 		(property "Reference" "LED6"
-			(at 112.522 146.304 0)
+			(at 122.682 146.304 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16815,7 +16815,7 @@
 			)
 		)
 		(property "Value" "HSMS-C150"
-			(at 112.522 148.844 0)
+			(at 122.682 148.844 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16826,7 +16826,7 @@
 			)
 		)
 		(property "Footprint" "Vault:FP-HSMS-C150-MFG"
-			(at 106.68 139.7 0)
+			(at 116.84 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16837,7 +16837,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 139.7 0)
+			(at 116.84 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16848,7 +16848,7 @@
 			)
 		)
 		(property "Description" "LED RED DIFFUSED CHIP SMD"
-			(at 106.68 139.7 0)
+			(at 116.84 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16859,7 +16859,7 @@
 			)
 		)
 		(property "NUMBER OF PINS" "2"
-			(at 103.886 139.192 0)
+			(at 114.046 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16871,7 +16871,7 @@
 			)
 		)
 		(property "COLOR" "Red"
-			(at 103.886 139.192 0)
+			(at 114.046 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16883,7 +16883,7 @@
 			)
 		)
 		(property "LEAD FREE" "Lead Free"
-			(at 103.886 139.192 0)
+			(at 114.046 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16895,7 +16895,7 @@
 			)
 		)
 		(property "LUMINOUS INTENSITY" "10mcd"
-			(at 103.886 139.192 0)
+			(at 114.046 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16907,7 +16907,7 @@
 			)
 		)
 		(property "POWER DISSIPATION" "65mW"
-			(at 103.886 139.192 0)
+			(at 114.046 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16919,7 +16919,7 @@
 			)
 		)
 		(property "VIEWING ANGLE" "170°"
-			(at 103.886 139.192 0)
+			(at 114.046 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16931,7 +16931,7 @@
 			)
 		)
 		(property "WIDTH" "1.6mm"
-			(at 103.886 139.192 0)
+			(at 114.046 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16943,7 +16943,7 @@
 			)
 		)
 		(property "LENGTH" "3.2mm"
-			(at 103.886 139.192 0)
+			(at 114.046 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16955,7 +16955,7 @@
 			)
 		)
 		(property "REACH SVHC" "No SVHC"
-			(at 103.886 139.192 0)
+			(at 114.046 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16967,7 +16967,7 @@
 			)
 		)
 		(property "HEIGHT" "1.1mm"
-			(at 103.886 139.192 0)
+			(at 114.046 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16979,7 +16979,7 @@
 			)
 		)
 		(property "DEPTH" "1.6mm"
-			(at 103.886 139.192 0)
+			(at 114.046 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16991,7 +16991,7 @@
 			)
 		)
 		(property "POWER RATING" "65mW"
-			(at 103.886 139.192 0)
+			(at 114.046 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17003,7 +17003,7 @@
 			)
 		)
 		(property "NUMBER OF ELEMENTS" "1"
-			(at 103.886 139.192 0)
+			(at 114.046 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17015,7 +17015,7 @@
 			)
 		)
 		(property "FORWARD CURRENT" "20mA"
-			(at 103.886 139.192 0)
+			(at 114.046 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17027,7 +17027,7 @@
 			)
 		)
 		(property "LENS COLOR" "White"
-			(at 103.886 139.192 0)
+			(at 114.046 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17039,7 +17039,7 @@
 			)
 		)
 		(property "LENS STYLE" "Rectangular"
-			(at 103.886 139.192 0)
+			(at 114.046 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17051,7 +17051,7 @@
 			)
 		)
 		(property "WAVELENGTH" "626nm"
-			(at 103.886 139.192 0)
+			(at 114.046 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17063,7 +17063,7 @@
 			)
 		)
 		(property "PACKAGE QUANTITY" "1"
-			(at 103.886 139.192 0)
+			(at 114.046 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17075,7 +17075,7 @@
 			)
 		)
 		(property "ILLUMINATION COLOR" "Red"
-			(at 103.886 139.192 0)
+			(at 114.046 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17087,7 +17087,7 @@
 			)
 		)
 		(property "RADIATION HARDENING" "No"
-			(at 103.886 139.192 0)
+			(at 114.046 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17099,7 +17099,7 @@
 			)
 		)
 		(property "FORWARD VOLTAGE" "2.1V"
-			(at 103.886 139.192 0)
+			(at 114.046 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17111,7 +17111,7 @@
 			)
 		)
 		(property "CASE CODE (IMPERIAL)" "1206"
-			(at 103.886 139.192 0)
+			(at 114.046 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17123,7 +17123,7 @@
 			)
 		)
 		(property "MAX OPERATING TEMPERATURE" "85°C"
-			(at 103.886 139.192 0)
+			(at 114.046 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17135,7 +17135,7 @@
 			)
 		)
 		(property "TEST CURRENT" "20mA"
-			(at 103.886 139.192 0)
+			(at 114.046 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17147,7 +17147,7 @@
 			)
 		)
 		(property "CASE/PACKAGE" "1206"
-			(at 103.886 139.192 0)
+			(at 114.046 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17159,7 +17159,7 @@
 			)
 		)
 		(property "LENS TRANSPARENCY" "Diffused"
-			(at 103.886 139.192 0)
+			(at 114.046 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17171,7 +17171,7 @@
 			)
 		)
 		(property "NUMBER OF LEDS" "1"
-			(at 103.886 139.192 0)
+			(at 114.046 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17183,7 +17183,7 @@
 			)
 		)
 		(property "REVERSE VOLTAGE" "5V"
-			(at 103.886 139.192 0)
+			(at 114.046 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17195,7 +17195,7 @@
 			)
 		)
 		(property "PACKAGING" "Tape and Reel"
-			(at 103.886 139.192 0)
+			(at 114.046 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17207,7 +17207,7 @@
 			)
 		)
 		(property "MOUNT" "Surface Mount"
-			(at 103.886 139.192 0)
+			(at 114.046 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17219,7 +17219,7 @@
 			)
 		)
 		(property "MIN OPERATING TEMPERATURE" "-40°C"
-			(at 103.886 139.192 0)
+			(at 114.046 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17231,7 +17231,7 @@
 			)
 		)
 		(property "CASE CODE (METRIC)" "3216"
-			(at 103.886 139.192 0)
+			(at 114.046 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17243,7 +17243,7 @@
 			)
 		)
 		(property "DOMINANT WAVELENGTH" "626nm"
-			(at 103.886 139.192 0)
+			(at 114.046 139.192 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17255,7 +17255,7 @@
 			)
 		)
 		(property "CODE_IPC" ""
-			(at 106.68 139.7 0)
+			(at 116.84 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17266,7 +17266,7 @@
 			)
 		)
 		(property "CODE_JEDEC" ""
-			(at 106.68 139.7 0)
+			(at 116.84 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17277,7 +17277,7 @@
 			)
 		)
 		(property "COMPTYPE" ""
-			(at 106.68 139.7 0)
+			(at 116.84 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17288,7 +17288,7 @@
 			)
 		)
 		(property "HIGH-RELIABILITY" ""
-			(at 106.68 139.7 0)
+			(at 116.84 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17299,7 +17299,7 @@
 			)
 		)
 		(property "PACKAGETOPMARKING" ""
-			(at 106.68 139.7 0)
+			(at 116.84 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17310,7 +17310,7 @@
 			)
 		)
 		(property "PINCOUNT" ""
-			(at 106.68 139.7 0)
+			(at 116.84 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17321,7 +17321,7 @@
 			)
 		)
 		(property "POWERWISE" ""
-			(at 106.68 139.7 0)
+			(at 116.84 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17332,7 +17332,7 @@
 			)
 		)
 		(property "RESISTANCE TOLERANCE" ""
-			(at 106.68 139.7 0)
+			(at 116.84 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17359,7 +17359,7 @@
 	)
 	(symbol
 		(lib_id "LEARNSAT_POBOY_v3.2.0-altium-import:GND_POWER_GROUND")
-		(at 59.69 157.48 0)
+		(at 69.85 157.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17369,7 +17369,7 @@
 		(dnp no)
 		(uuid "e72896a9-f47c-4950-81db-1fc14dca53da")
 		(property "Reference" "#PWR0114"
-			(at 59.69 157.48 0)
+			(at 69.85 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17380,7 +17380,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 59.69 163.83 0)
+			(at 69.85 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17390,7 +17390,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 59.69 157.48 0)
+			(at 69.85 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17400,7 +17400,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 157.48 0)
+			(at 69.85 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17410,7 +17410,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 59.69 157.48 0)
+			(at 69.85 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17938,7 +17938,7 @@
 	)
 	(symbol
 		(lib_id "University of Georgia:root_0_CMP-001-0001-4_University of Georgia")
-		(at 191.77 68.58 0)
+		(at 208.28 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17948,7 +17948,7 @@
 		(dnp no)
 		(uuid "f1f1aecb-3e8d-4bad-889d-5782fa3dab80")
 		(property "Reference" "611"
-			(at 194.056 67.437 0)
+			(at 210.566 64.897 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17959,7 +17959,7 @@
 			)
 		)
 		(property "Value" "TPAD6R"
-			(at 194.056 72.263 0)
+			(at 210.566 69.723 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17970,7 +17970,7 @@
 			)
 		)
 		(property "Footprint" "Vault:TP06R"
-			(at 191.77 68.58 0)
+			(at 208.28 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17981,7 +17981,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 191.77 68.58 0)
+			(at 208.28 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17992,7 +17992,7 @@
 			)
 		)
 		(property "Description" "0.6mm round"
-			(at 191.77 68.58 0)
+			(at 208.28 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18003,7 +18003,7 @@
 			)
 		)
 		(property "PINS" "1"
-			(at 191.262 66.04 0)
+			(at 207.772 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18015,7 +18015,7 @@
 			)
 		)
 		(property "MIN OPERATING TEMPERATURE" ""
-			(at 191.262 66.04 0)
+			(at 207.772 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18027,7 +18027,7 @@
 			)
 		)
 		(property "MOUNTING TECHNOLOGY" ""
-			(at 191.262 66.04 0)
+			(at 207.772 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18039,7 +18039,7 @@
 			)
 		)
 		(property "MAX OPERATING TEMPERATURE" ""
-			(at 191.262 66.04 0)
+			(at 207.772 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18051,7 +18051,7 @@
 			)
 		)
 		(property "CASE/PACKAGE" ""
-			(at 191.262 66.04 0)
+			(at 207.772 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18063,7 +18063,7 @@
 			)
 		)
 		(property "ROHS COMPLIANT" ""
-			(at 191.262 66.04 0)
+			(at 207.772 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18075,7 +18075,7 @@
 			)
 		)
 		(property "CODE_IPC" ""
-			(at 191.77 68.58 0)
+			(at 208.28 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18086,7 +18086,7 @@
 			)
 		)
 		(property "CODE_JEDEC" ""
-			(at 191.77 68.58 0)
+			(at 208.28 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18097,7 +18097,7 @@
 			)
 		)
 		(property "COMPTYPE" ""
-			(at 191.77 68.58 0)
+			(at 208.28 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18108,7 +18108,7 @@
 			)
 		)
 		(property "HIGH-RELIABILITY" ""
-			(at 191.77 68.58 0)
+			(at 208.28 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18119,7 +18119,7 @@
 			)
 		)
 		(property "PACKAGETOPMARKING" ""
-			(at 191.77 68.58 0)
+			(at 208.28 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18130,7 +18130,7 @@
 			)
 		)
 		(property "PINCOUNT" ""
-			(at 191.77 68.58 0)
+			(at 208.28 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18141,7 +18141,7 @@
 			)
 		)
 		(property "POWERWISE" ""
-			(at 191.77 68.58 0)
+			(at 208.28 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18152,7 +18152,7 @@
 			)
 		)
 		(property "RESISTANCE TOLERANCE" ""
-			(at 191.77 68.58 0)
+			(at 208.28 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18176,7 +18176,7 @@
 	)
 	(symbol
 		(lib_id "LEARNSAT_POBOY_v3.2.0-altium-import:GND_POWER_GROUND")
-		(at 81.28 157.48 0)
+		(at 91.44 157.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18186,7 +18186,7 @@
 		(dnp no)
 		(uuid "f52c4100-22b1-4a69-bdaf-774ad8e43200")
 		(property "Reference" "#PWR0119"
-			(at 81.28 157.48 0)
+			(at 91.44 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18197,7 +18197,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 81.28 163.83 0)
+			(at 91.44 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18207,7 +18207,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 81.28 157.48 0)
+			(at 91.44 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18217,7 +18217,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 157.48 0)
+			(at 91.44 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18227,7 +18227,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 81.28 157.48 0)
+			(at 91.44 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

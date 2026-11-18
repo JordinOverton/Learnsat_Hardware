@@ -1832,7 +1832,7 @@
         "uuid": "31302da5-a970-4b2b-aa05-afcd06cb9d09"
       }
     ],
-    "used_designators": "#PWR131,U10",
+    "used_designators": "#PWR131,U10,R11-14",
     "variants": []
   },
   "sheets": [

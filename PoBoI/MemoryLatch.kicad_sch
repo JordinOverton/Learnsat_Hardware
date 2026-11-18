@@ -357,17 +357,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 106.68) (xy 81.28 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0dc93059-f41f-4992-b669-8b7457327823")
-	)
-	(wire
-		(pts
-			(xy 104.14 116.84) (xy 88.9 116.84)
+			(xy 104.14 116.84) (xy 92.71 116.84)
 		)
 		(stroke
 			(width 0)
@@ -377,7 +367,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 109.22) (xy 147.32 109.22)
+			(xy 129.54 109.22) (xy 135.89 109.22)
 		)
 		(stroke
 			(width 0)
@@ -397,7 +387,17 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 111.76) (xy 88.9 111.76)
+			(xy 104.14 106.68) (xy 101.6 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98178aba-7561-4717-b86b-b762ddf2a43e")
+	)
+	(wire
+		(pts
+			(xy 104.14 111.76) (xy 92.71 111.76)
 		)
 		(stroke
 			(width 0)
@@ -407,17 +407,17 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 106.68) (xy 81.28 109.22)
+			(xy 101.6 106.68) (xy 101.6 101.6)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a3f27167-9260-40fa-a0a1-c29b95bbb93a")
+		(uuid "a17f4e24-9957-4fda-8d34-eb82637b74de")
 	)
 	(wire
 		(pts
-			(xy 104.14 109.22) (xy 88.9 109.22)
+			(xy 104.14 109.22) (xy 92.71 109.22)
 		)
 		(stroke
 			(width 0)
@@ -435,9 +435,19 @@
 		)
 		(uuid "b50012f8-95cd-45f8-ad58-ee2b319ae55f")
 	)
+	(wire
+		(pts
+			(xy 95.25 101.6) (xy 101.6 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d14a79cc-1eb8-41d8-a821-5dad01ae232d")
+	)
 	(global_label "3V3_Secondary"
 		(shape input)
-		(at 88.9 111.76 180)
+		(at 92.71 111.76 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -447,7 +457,7 @@
 		)
 		(uuid "1c86545b-beb8-442e-becc-1551e0f4c700")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 71.7031 111.76 0)
+			(at 75.5131 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -461,7 +471,7 @@
 	)
 	(global_label "StartupRead"
 		(shape input)
-		(at 147.32 109.22 0)
+		(at 135.89 109.22 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -471,7 +481,7 @@
 		)
 		(uuid "1d9d790f-666a-462b-ace8-ee4bdcbf246e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 161.8559 109.22 0)
+			(at 150.4259 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -485,7 +495,7 @@
 	)
 	(global_label "StartupWrite"
 		(shape input)
-		(at 88.9 109.22 180)
+		(at 92.71 109.22 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -495,7 +505,7 @@
 		)
 		(uuid "7b15ff85-6793-4afc-a904-6b01413ea715")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 74.364 109.22 0)
+			(at 78.174 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -509,7 +519,7 @@
 	)
 	(global_label "3V3"
 		(shape input)
-		(at 88.9 116.84 180)
+		(at 92.71 116.84 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -519,7 +529,7 @@
 		)
 		(uuid "b7348449-3739-412f-83d5-9c49dee9e8eb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 82.4072 116.84 0)
+			(at 86.2172 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -533,7 +543,7 @@
 	)
 	(symbol
 		(lib_id "LEARNSAT_POBOY_v3.2.0-altium-import:GND_POWER_GROUND")
-		(at 81.28 109.22 0)
+		(at 95.25 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -543,7 +553,7 @@
 		(dnp no)
 		(uuid "b5c179ac-6cc1-4d2a-9c14-b1f0f7df3951")
 		(property "Reference" "#PWR0109"
-			(at 81.28 109.22 0)
+			(at 95.25 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -554,7 +564,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 81.28 115.57 0)
+			(at 95.25 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -564,7 +574,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 81.28 109.22 0)
+			(at 95.25 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -574,7 +584,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 109.22 0)
+			(at 95.25 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -584,7 +594,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 81.28 109.22 0)
+			(at 95.25 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
